@@ -51,7 +51,7 @@
       gap: 10px;
       z-index: 100;
     }
-    .btn-download {
+    .btn-action {
       background: var(--brand);
       color: #faf9f5 !important;
       padding: 8px 16px;
@@ -64,10 +64,20 @@
       align-items: center;
       gap: 6px;
       transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
     }
-    .btn-download:hover {
+    .btn-action:hover {
       background: #132742;
       transform: translateY(-1px);
+    }
+    .btn-secondary {
+      background: #fff;
+      color: var(--brand) !important;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    .btn-secondary:hover {
+      background: var(--ivory);
     }
     @media (max-width: 640px) {
       body { padding: 16px 14px; }
@@ -548,7 +558,10 @@
 </section>
 
 <div class="screen-actions">
-  <a href="resume-en.pdf" download="Yan_Zhong_Resume.pdf" class="btn-download">
+  <a href="resume-zh.html" class="btn-action btn-secondary">
+    中文版
+  </a>
+  <a href="resume-en.pdf" download="Yan_Zhong_Resume.pdf" class="btn-action">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
     Download PDF
   </a>

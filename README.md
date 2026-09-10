@@ -1,35 +1,45 @@
-# Yan Zhong (钟岩) · Resume
+# 钟岩 (Yan Zhong) · 双语个人简历 / Resume
 
-> Senior Full-Stack Engineer · AI & Web Platforms
+> Senior Full-Stack Engineer · AI & Web Platforms / 全栈工程师 · AI应用 & Web图形平台
 
-- 🌐 **Live Web Resume**: [https://clrockrock.github.io/resume/](https://clrockrock.github.io/resume/)
-- 📄 **Download PDF**: [resume-en.pdf](resume-en.pdf)
+- 🌐 **Online Web Resumes (双语在线简历)**:
+  - 🇺🇸 **English Version**: [https://clrockrock.github.io/resume/](https://clrockrock.github.io/resume/)
+  - 🇨🇳 **中文版**: [https://clrockrock.github.io/resume/resume-zh.html](https://clrockrock.github.io/resume/resume-zh.html)
+- 📄 **Download PDFs (PDF 简历直链)**:
+  - 🇺🇸 **English PDF (2-Page A4)**: [resume-en.pdf](resume-en.pdf)
+  - 🇨🇳 **中文版 PDF (2页标准 A4)**: [resume-zh.pdf](resume-zh.pdf)
 - 💼 **LinkedIn**: [linkedin.com/in/zhongyan](https://www.linkedin.com/in/zhongyan)
 - 🐙 **GitHub**: [github.com/clrockrock](https://github.com/clrockrock)
 - 📧 **Email**: [noclrock@gmail.com](mailto:noclrock@gmail.com)
 
 ---
 
-## About
+## 个人概况 / About
+
+拥有 12 年软件研发经验的全栈工程师，聚焦 AI 应用落地、自由画布图形引擎、动态配置面板与复杂数据可视化体系建设。
 
 12-year Senior Full-Stack Engineer specializing in AI-native web applications, infinite canvas graphic engines, dynamic low-code platforms, and complex data visualization systems.
 
-Typeset using the [Kami](https://github.com/tw93/kami) design system (Charter serif typography, warm parchment background, and ink-blue accents).
+排版完全遵循 [Kami](https://github.com/tw93/kami) 纸质美学体系（英文使用 Charter 衬线字体，中文使用仓耳今楷02，暖米色纸张 `#f5f4ed` 与沉稳墨蓝 `#1B365D` 强调色，严格双页 A4 黄金平衡）。
 
-## Project Structure
+## 项目结构 / Project Structure
 
 ```text
-├── index.html        # Main web entrypoint (responsive + download button)
-├── resume-en.html    # Kami resume source markup
-├── resume-en.pdf     # 2-page A4 print-ready PDF
-├── content.json      # Structured resume content IR
-└── fonts/            # JetBrains Mono font assets
+├── index.html        # 英文简历主入口（带双语切换 & Download PDF 按钮）
+├── resume-en.html    # 英文源文件
+├── resume-en.pdf     # 英文交付 PDF（严格 2 页）
+├── resume-zh.html    # 中文简历网页（带双语切换 & 下载 PDF 按钮）
+├── resume-zh.pdf     # 中文交付 PDF（严格 2 页）
+├── content.json      # 英文结构化数据契约 IR
+├── content-cn.json   # 中文结构化数据契约 IR
+└── fonts/            # 自包含字体资源（JetBrains Mono, 仓耳今楷02）
 ```
 
-## Preview Locally
+## 本地预览 / Preview Locally
 
-Simply open `index.html` in your browser:
+双击或直接在浏览器打开即可：
 
 ```bash
-open index.html
+open index.html        # 英文版
+open resume-zh.html    # 中文版
 ```

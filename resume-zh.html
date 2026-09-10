@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>钟岩 · 个人简历</title>
+<meta name="author" content="钟岩">
+<meta name="description" content="拥有12年软件研发经验的全栈工程师，深耕AI应用落地、自由画布图形引擎、动态配置面板与复杂数据可视化体系。">
+<meta name="keywords" content="钟岩, 全栈工程师, 前端架构, AI应用, 自由画布, TypeScript, Angular, Vue, Node.js">
+<meta name="generator" content="Kami">
+<style>
+  /* W04 / regular face for body text */
+  @font-face {
+    font-family: "TsangerJinKai02";
+    src: url("fonts/TsangerJinKai02-W04.ttf") format("truetype"),
+         url("https://cdn.jsdelivr.net/gh/tw93/Kami@main/assets/fonts/TsangerJinKai02-W04.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  /* W05 / medium face for headings (no synthetic bold) */
+  @font-face {
+    font-family: "TsangerJinKai02";
+    src: url("fonts/TsangerJinKai02-W05.ttf") format("truetype"),
+         url("https://cdn.jsdelivr.net/gh/tw93/Kami@main/assets/fonts/TsangerJinKai02-W05.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "JetBrains Mono";
+    src: url("fonts/JetBrainsMono.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @page {
+    size: A4;
+    margin: 11mm 13mm 11mm 13mm;
+    background: #f5f4ed;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --parchment: #f5f4ed;
+    --ivory:     #faf9f5;
+    --border:    #e8e6dc;
+    --border-soft: #e5e3d8;
+    --near-black: #141413;
+    --dark-warm: #3d3d3a;
+    --olive:     #504e49;
+    --stone:     #6b6a64;
+    --brand:     #1B365D;
+    --brand-tint: #EEF2F7;
+    --serif: "TsangerJinKai02", "Source Han Serif SC", "Source Han Serif CN", "Songti SC", "STSong", serif;
+    --sans: var(--serif);
+    --mono: "JetBrains Mono", "SF Mono", monospace;
+  }
+
+  html, body { background: var(--parchment); }
+
+  @media screen {
+    body { max-width: 210mm; margin: 0 auto; padding: 11mm 13mm; position: relative; }
+    .screen-actions {
+      position: fixed;
+      bottom: 20px;
+      right: 24px;
+      display: flex;
+      gap: 10px;
+      z-index: 100;
+    }
+    .btn-action {
+      background: var(--brand);
+      color: #faf9f5 !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-family: var(--sans);
+      font-size: 9.5pt;
+      font-weight: 500;
+      box-shadow: 0 4px 14px rgba(27, 54, 93, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+    .btn-action:hover {
+      background: #132742;
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      background: #fff;
+      color: var(--brand) !important;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    .btn-secondary:hover {
+      background: var(--ivory);
+    }
+    @media (max-width: 640px) {
+      body { padding: 16px 14px; }
+      .header { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .contact { text-align: left; }
+      .metrics { grid-template-columns: 1fr 1fr; gap: 12px 10px; }
+      .timeline { flex-direction: column; gap: 10px; }
+      .convictions { grid-template-columns: 1fr; gap: 14px; }
+      .proj-role { float: none; display: inline-block; margin-top: 4px; }
+      .skill-row { flex-direction: column; gap: 2px; }
+      .skill-label { width: auto; }
+      .screen-actions { bottom: 14px; right: 14px; }
+    }
+  }
+
+  @media print {
+    .screen-actions { display: none !important; }
+  }
+
+  body {
+    color: var(--near-black);
+    font-family: var(--serif);
+    font-size: 9.35pt;
+    line-height: 1.54;
+    letter-spacing: 0.25pt;
+    widows: 3;
+    orphans: 3;
+  }
+
+  .serif { font-family: var(--serif); }
+  .mono  { font-family: var(--mono); }
+
+  a { color: var(--brand); text-decoration: none; }
+
+  /* HEADER */
+  .header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 5.5mm;
+    padding-bottom: 2.8mm;
+    border-bottom: 0.6pt solid var(--border);
+  }
+  .header > div:first-child { flex-shrink: 0; }
+  .name {
+    font-family: var(--serif);
+    font-size: 26pt;
+    font-weight: 500;
+    letter-spacing: 0.5pt;
+    color: var(--near-black);
+    line-height: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 3mm;
+    white-space: nowrap;
+  }
+  .alias {
+    font-size: 13pt;
+    font-weight: 400;
+    color: var(--olive);
+    letter-spacing: 0.2pt;
+  }
+  .contact {
+    text-align: right;
+    font-size: 9pt;
+    color: var(--stone);
+    line-height: 1.55;
+  }
+  .contact .role {
+    color: var(--brand);
+    font-size: 10.5pt;
+    font-weight: 500;
+  }
+  .contact .sep { color: var(--border); margin: 0 0.35em; }
+  .contact a { color: var(--dark-warm); }
+  .contact .loc { color: var(--olive); font-weight: 500; }
+
+  /* METRICS */
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 6mm;
+    margin-bottom: 5.2mm;
+  }
+  .metric {
+    padding: 1.2mm 0 1.5mm;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8mm;
+    min-width: 0;
+    break-inside: avoid;
+  }
+  .metric-value {
+    font-family: var(--serif);
+    font-size: 13.5pt;
+    font-weight: 500;
+    color: var(--brand);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .metric-label {
+    font-size: 8.9pt;
+    color: var(--olive);
+    line-height: 1.25;
+    white-space: nowrap;
+  }
+
+  /* SECTION TITLE */
+  .section-title {
+    font-family: var(--serif);
+    font-size: 12.8pt;
+    font-weight: 500;
+    color: var(--near-black);
+    border-bottom: 0.5pt solid var(--border);
+    padding: 0 0 1.2mm 0;
+    margin: 7.2mm 0 2.6mm 0;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2.5mm;
+  }
+  .section-title .sub {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 8.9pt;
+    color: var(--stone);
+    letter-spacing: 0.2pt;
+  }
+  section:first-of-type .section-title { margin-top: 0; }
+  .page-break > .section-title { margin-top: 0; }
+
+  /* SUMMARY */
+  .summary { font-size: 9.2pt; line-height: 1.56; color: var(--near-black); }
+  .summary .hl { color: var(--brand); }
+
+  /* TIMELINE */
+  .timeline { display: flex; gap: 6.5mm; margin-bottom: 4.5mm; }
+  .tl-step { flex: 1; padding: 0.8mm 0; break-inside: avoid; }
+  .tl-top {
+    display: flex; align-items: baseline; gap: 1.8mm;
+    margin-bottom: 0.6mm;
+  }
+  .tl-year {
+    font-family: var(--serif);
+    font-size: 10.8pt; font-weight: 500;
+    color: var(--brand); line-height: 1;
+  }
+  .tl-head {
+    font-size: 10.4pt; font-weight: 500;
+    color: var(--near-black);
+  }
+  .tl-body { font-size: 8.8pt; color: var(--olive); line-height: 1.5; }
+
+  /* PROJECTS */
+  .project {
+    padding: 6.2mm 0;
+    break-inside: avoid;
+  }
+  .page-break .project {
+    padding: 4.2mm 0;
+  }
+  .project:first-of-type {
+    padding-top: 1.8mm;
+  }
+  .proj-head {
+    display: block; margin-bottom: 1mm;
+  }
+  .proj-name {
+    font-family: var(--serif);
+    font-size: 11pt; font-weight: 500; color: var(--near-black);
+  }
+  .proj-kind { font-size: 10.2pt; color: var(--olive); margin-left: 1.2mm; }
+  .proj-role {
+    font-size: 8.6pt; color: var(--brand); font-weight: 500;
+    float: right; background: #EEF2F7;
+    padding: 0.5mm 1.8mm; border-radius: 2pt; letter-spacing: 0.3pt;
+    white-space: nowrap;
+  }
+  .proj-lines { display: table; width: 100%; margin-top: 0.6mm; }
+  .proj-row { display: table-row; }
+  .proj-label {
+    display: table-cell; width: 14mm;
+    font-size: 8.9pt; color: var(--brand);
+    font-weight: 500; letter-spacing: 0.4pt;
+    padding: 0.6mm 0; vertical-align: top;
+  }
+  .proj-text {
+    display: table-cell; font-size: 9.1pt;
+    color: var(--near-black); line-height: 1.56;
+    padding: 0.3mm 0 0.6mm 1mm;
+  }
+  .proj-text .hl { color: var(--brand); font-weight: 500; }
+
+  /* PAGE 2 FORCE BREAK */
+  .page-break { break-before: page; }
+
+  /* CONVICTIONS */
+  .convictions {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 4mm;
+    margin-top: 2.2mm;
+  }
+  .conv-card { padding: 0 1.5mm 0 0; break-inside: avoid; }
+  .conv-head {
+    font-family: var(--serif);
+    font-size: 10pt; font-weight: 500;
+    color: var(--near-black); margin-bottom: 0.9mm;
+    display: flex; align-items: baseline; gap: 1.8mm;
+  }
+  .conv-head .year {
+    color: var(--brand); font-weight: 500;
+    font-size: 9pt;
+    font-variant-numeric: tabular-nums;
+  }
+  .conv-body {
+    font-size: 8.9pt; color: var(--olive);
+    line-height: 1.5;
+  }
+  .conv-body .hl { color: var(--brand); }
+
+  /* SKILLS */
+  .skill-row {
+    display: flex; gap: 3mm; padding: 2.4mm 0;
+    border-bottom: 0.3pt dotted var(--border);
+    align-items: baseline;
+  }
+  .skill-row:last-of-type { border-bottom: none; }
+  .skill-label {
+    font-size: 8.9pt; font-weight: 500;
+    color: var(--brand); letter-spacing: 0.4pt;
+    width: 38mm; flex-shrink: 0;
+    line-height: 1.4;
+  }
+  .skill-body { font-size: 9.05pt; color: var(--near-black); line-height: 1.48; flex: 1; }
+  .skill-body .em-brand { color: var(--brand); font-weight: 500; }
+
+  .no-break { break-inside: avoid; }
+
+  /* EDUCATION */
+  .edu-row {
+    display: flex; justify-content: space-between;
+    align-items: baseline; padding: 2.5mm 0;
+  }
+  .edu-row .school {
+    font-family: var(--serif);
+    font-weight: 500; font-size: 10.8pt;
+  }
+  .edu-row .major { color: var(--olive); font-size: 9.2pt; }
+  .edu-row .date { color: var(--stone); font-variant-numeric: tabular-nums; font-size: 8.9pt; white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ PAGE 1 ═══════════ -->
+
+<div class="header">
+  <div>
+    <div class="name serif">钟岩 <span class="alias">Yan Zhong</span></div>
+  </div>
+  <div class="contact">
+    <span class="role">全栈工程师 · AI应用 &amp; Web图形平台</span>
+    <br>
+    <a href="https://github.com/clrockrock">github.com/clrockrock</a>
+    <span class="sep">·</span>
+    <a href="mailto:noclrock@gmail.com">noclrock@gmail.com</a>
+    <span class="sep">·</span>
+    <span>13129990302</span>
+    <span class="sep">·</span>
+    <span class="loc">武汉</span>
+  </div>
+</div>
+
+<div class="metrics">
+  <div class="metric"><span class="metric-value serif">12年</span><span class="metric-label">全栈与架构研发经验</span></div>
+  <div class="metric"><span class="metric-value serif">5+</span><span class="metric-label">核心中后台与AI系统交付</span></div>
+  <div class="metric"><span class="metric-value serif">99.5%</span><span class="metric-label">AI大屏链路有效率</span></div>
+  <div class="metric"><span class="metric-value serif">60 FPS</span><span class="metric-label">自由画布流畅渲染</span></div>
+</div>
+
+<section>
+  <div class="section-title">个人优势</div>
+  <div class="summary">
+    拥有 12 年软件研发经验，聚焦 AI 应用落地、自由画布图形引擎、动态配置面板与复杂数据可视化体系建设。长期担任前端小组长及中台业务组组长，主导核心架构设计与工程化演进，精通 Angular、Vue、React、TypeScript、Node.js 及 Java 等技术栈。
+  </div>
+</section>
+
+<section>
+  <div class="section-title">工作历程<span class="sub">2014 - 至今 · 12年软件工程与架构实践</span></div>
+
+  <div class="timeline">
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2014 - 2017</div><div class="tl-head">企业架构沉淀</div></div>
+      <div class="tl-body">企业架构沉淀：主导RBAC权限体系与Spring AOP审计系统建设。</div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2017 - 2023</div><div class="tl-head">实时交互协同</div></div>
+      <div class="tl-body">实时交互协同：攻坚IoT遥测管道、TRTC双端同屏与离线状态。</div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2023 - 至今</div><div class="tl-head">AI系统与图形基座</div></div>
+      <div class="tl-body">AI系统与图形基座：主导自由画布底层引擎与Univer大屏链路。</div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">爱图表Aitubiao与画布引擎</span>
+      <span class="proj-kind">· 2023 - 至今 · 自由画布与AI内容平台</span>
+      <span class="proj-role">前端组长 &amp; 中台组长</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">角色</div>
+        <div class="proj-text">担任前端小组长及中台业务组组长，负责公司旗舰级在线设计与AI内容生成平台核心前端架构，统筹需求拆解与技术评审。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">动作</div>
+        <div class="proj-text">主导自由画布底层交互基座建设，覆盖画布缩放、平移拖拽、多选区、尺寸控制、刻度尺与复杂元素层级管理等能力。设计统一动态属性配置体系统一管理图表、地图、文本、图片、表格、形状等7类复杂元素，极大提升复用效率。推动模板页SSR与SEO优化，结合AI工作流批量生成关键词与描述；探索AI Agent流程（Cursor、Claude Code）辅助重构审查。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">结果</div>
+        <div class="proj-text">实现复杂多元素自由画布在 <span class="hl">60 FPS</span> 下流畅渲染，7类元素配置复用率达 100%，新元素接入研发周期缩短 <span class="hl">60%</span>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">AI数据大屏与Univer计算链路</span>
+      <span class="proj-kind">· 2023 - 至今 · 自动化生成工作流</span>
+      <span class="proj-role">架构负责人</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">角色</div>
+        <div class="proj-text">主导自然语言向企业级高可靠数据大屏转化的核心数据提取、公式执行与智能可视化链路建设。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">动作</div>
+        <div class="proj-text">在Dashboard中深度接入Headless Workbook与Univer，完成数据抽取、公式计算、图表规划与样式编排。基于Qwen小模型微调与Ollama本地审核链路，提升图表类型推荐与字段映射质量。建立语义审核、失败恢复与动态重规划反馈闭环，增强AI生成结果的可控性与稳定性。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">结果</div>
+        <div class="proj-text">AI大屏生成Schema校验通过率提升至 <span class="hl">99.5%</span>，通过自动自纠错机制消除生成链路中的不可逆失败。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">鲸云保智能展业平台</span>
+      <span class="proj-kind">· 2021 - 2023 · 实时多端协同工具</span>
+      <span class="proj-role">前端核心骨干</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">角色</div>
+        <div class="proj-text">前端核心骨干，负责保险代理人智能展业平台H5核心应用与多端协同演示系统研发。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">动作</div>
+        <div class="proj-text">基于TIM即时通讯与腾讯TRTC实现主设备与子设备页面数据毫秒级同步、远程讲解与画笔标注。利用前端Canvas像素级图像算法绕过html2canvas对CSS3滤镜支持缺陷，实现不同模板下Logo动态染色。打通pdf.js预览与wkhtmltopdf离线工具链，支持导出高保真打印PDF文件。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">结果</div>
+        <div class="proj-text">实现 <span class="hl">低于 200ms</span> 低延迟双端实时同屏交互，支撑 <span class="hl">100+款模板</span> 的名片生成与离线保单批量导出。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PAGE 2 ═══════════ -->
+
+<section class="page-break">
+  <div class="section-title">核心系统与工程交付<span class="sub">工业级规模与弹性高可用交付</span></div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">神龙在线阅卷与教学系统</span>
+      <span class="proj-kind">· 2021 · 高并发在线考试与批注</span>
+      <span class="proj-role">模块负责人</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">角色</div>
+        <div class="proj-text">前端模块负责人，主导在线答题卡扫描批阅与高并发教学考核平台建设。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">动作</div>
+        <div class="proj-text">结合阿里云OSS分片断点续传与IndexedDB数据库开发恢复机制，支持页面关闭后无缝续传。封装vue-cropper截图插件并劫持鼠标键盘事件，实现答题卡批注、复制粘贴与画质增强合成。设计通用数据上报组件对考生答题耗时、视频播放完播率等核心业务数据进行埋点采集。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">结果</div>
+        <div class="proj-text">实现答题卡上传网络中断时的 <span class="hl">零丢失秒级断点恢复</span>，每日支撑教师在线批注 <span class="hl">数万张答题卡</span>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">黄石爱康慢病管理系统</span>
+      <span class="proj-kind">· 2017 - 2021 · 医疗IoT与实时遥测中心</span>
+      <span class="proj-role">全栈工程师</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">角色</div>
+        <div class="proj-text">全栈工程师，负责慢病管理平台医生端、患者端及医疗IoT设备数据中心建设。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">动作</div>
+        <div class="proj-text">基于Netty搭建高性能Socket服务器实时接收第三方健康设备数据，前端WebSocket双向推流。整合TIM即时通讯支持图文音视频及病例患教专有富媒体消息模板。重写Vue Router与浏览器历史状态管理方法，配合keep-alive彻底解决多级跳转表单数据丢失。</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">结果</div>
+        <div class="proj-text">实现体征数据毫秒级 <span class="hl">WebSocket推送</span> 与动态图表渲染，达成复杂临床多级流转中 <span class="hl">零表单状态丢失</span>。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">架构判断与技术信条</div>
+  <div class="convictions">
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2024</span>AI系统非确定性编译</div>
+      <div class="conv-body">
+        将大模型生成视作带概率的代码编译，依托 Headless Workbook 逻辑校验与闭环自愈取代脆弱的 Prompt 猜测，确保生成链路确定性。
+      </div>
+    </div>
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2023</span>自由画布坐标系基座</div>
+      <div class="conv-body">
+        在功能扩张前固化视口变换、网格标尺与命中判定底层基石，避免后续多元素图表及富文本体系的重构震荡，支撑稳定演进。
+      </div>
+    </div>
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2021</span>弹性状态与离线连续</div>
+      <div class="conv-body">
+        优先采用 IndexedDB 本地持久化缓存配合分片断点续传机制，从容应对弱网、抖动与标签意外关闭，守护数据绝对可靠。
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">核心能力</div>
+  <div class="skill-row">
+    <div class="skill-label">前端架构与画布引擎</div>
+    <div class="skill-body">前端架构与画布引擎：精通 <span class="em-brand">TypeScript、Angular、Vue、React</span>、自由画布底层算法、动态低代码面板与SSR/SEO架构。</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">AI工程与Agent提效</div>
+    <div class="skill-body">AI工程与Agent提效：精通 <span class="em-brand">Qwen模型微调、Ollama本地链路</span>、语义校验门禁、自动化自愈闭环与AI Agent研发流程。</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">全栈架构与数据计算</div>
+    <div class="skill-body">全栈架构与数据计算：深入掌握 <span class="em-brand">Univer/Headless Workbook内存计算、ECharts</span>、Yjs协同、Node.js与Java。</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">实时通信与媒体处理</div>
+    <div class="skill-body">实时通信与媒体处理：精通 <span class="em-brand">WebSocket、Netty、TRTC</span>、TIM IM、Canvas像素图像操作、pdf.js与自动化导出工具链。</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">工程领导与运维保障</div>
+    <div class="skill-body">工程领导与运维保障：具备小组技术管理经验，熟练掌握 <span class="em-brand">Nginx规则编排、Linux排错救火</span> 与自动化CI/CD流水线。</div>
+  </div>
+</section>
+
+<section class="no-break">
+  <div class="section-title">教育背景</div>
+  <div class="edu-row">
+    <div>
+      <span class="school serif">华夏理工学院</span>
+      <span class="major"> · 自动化 · 本科 · 扎实的控制理论、嵌入式系统与自动化工程底蕴。</span>
+    </div>
+    <div class="date">2010 - 2014</div>
+  </div>
+</section>
+
+<div class="screen-actions">
+  <a href="index.html" class="btn-action btn-secondary">
+    English
+  </a>
+  <a href="resume-zh.pdf" download="钟岩_个人简历.pdf" class="btn-action">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+    下载 PDF
+  </a>
+</div>
+
+</body>
+</html>
