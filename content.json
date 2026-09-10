@@ -1,0 +1,122 @@
+{
+  "type": "resume",
+  "lang": "en",
+  "brief": {
+    "audience": "Hiring managers and engineering recruiters on LinkedIn for Senior Full-Stack and AI Application roles",
+    "job": "Earn interviews by proving architectural depth, infinite canvas expertise, and AI pipeline outcomes",
+    "template": "resume-en",
+    "formats": ["html", "pdf"],
+    "page_target": 2,
+    "narrative": "Scope first, then evidence, then fit",
+    "required_facts": [
+      "12 years experience",
+      "Aitubiao AI platform",
+      "Univer integration",
+      "Canvas engine",
+      "Wuhan Huaxia Institute of Technology"
+    ],
+    "required_assets": [],
+    "acceptance_checks": [
+      "two pages exactly",
+      "83-95% fill balance",
+      "all atomic facts survive"
+    ]
+  },
+  "content": {
+    "name": "Yan Zhong",
+    "title": "Senior Full-Stack Engineer · AI & Web Platforms",
+    "contact": "github.com/clrockrock · noclrock@gmail.com · +86 131 2999 0302 · Wuhan, China",
+    "summary": "Senior Full-Stack Engineer with 12 years of software engineering experience, specializing in AI-native web applications, infinite canvas graphic engines, dynamic low-code platforms, and complex data visualization systems. Proven track record leading frontend teams and delivering resilient full-stack systems across Angular, Vue, React, TypeScript, Node.js, and Java.",
+    "metrics": [
+      { "value": "12 Yrs", "label": "Full-Stack & Architecture" },
+      { "value": "5+", "label": "Enterprise Platforms Delivered" },
+      { "value": "99.5%", "label": "AI Pipeline Schema Validity" },
+      { "value": "60 FPS", "label": "Infinite Canvas Rendering" }
+    ],
+    "timeline": [
+      {
+        "period": "2014 - 2017",
+        "milestone": "Enterprise Foundations: Architected Spring AOP audit layers and RBAC systems."
+      },
+      {
+        "period": "2017 - 2023",
+        "milestone": "Real-Time Systems: Built IoT socket telemetry, TRTC co-browsing, and state."
+      },
+      {
+        "period": "2023 - Present",
+        "milestone": "AI Systems & Canvas: Spearheaded infinite canvas engine and Univer pipeline."
+      }
+    ],
+    "projects": [
+      {
+        "name": "Aitubiao Studio & Canvas Engine",
+        "period": "2023 - Present",
+        "role": "Frontend Lead & Middle-Platform Lead for enterprise AI content generation platform serving AI PPT, dashboards, and infographics.",
+        "actions": [
+          "Architected infinite canvas engine supporting zoom, pan, multi-selection, resizing, rulers, and z-index ordering.",
+          "Designed dynamic property inspector unifying charts, geo-maps, shapes, rich text, and tables.",
+          "Engineered SSR and structured SEO pipelines with AI workflows generating keywords and descriptions."
+        ],
+        "impact": "Delivered 60 FPS multi-element canvas rendering and unified dynamic configuration across 7 element types, reducing new element integration time by 60%."
+      },
+      {
+        "name": "AI Dashboard & Univer Pipeline",
+        "period": "2023 - Present",
+        "role": "Lead Architect for automated generative data workflows transforming natural language prompts into production dashboards.",
+        "actions": [
+          "Integrated Headless Workbook (Univer) for in-memory data calculation, formula execution, and schema parsing.",
+          "Fine-tuned Qwen models via Ollama local training pipelines for automated chart selection and field mapping.",
+          "Implemented semantic validation, automated error recovery, and replanning loops to stabilize LLM outputs."
+        ],
+        "impact": "Achieved 99.5% schema validity and cut generation failure rates through automated self-correction loops."
+      },
+      {
+        "name": "Jingyunbao Smart Insurance Platform",
+        "period": "2021 - 2023",
+        "role": "Senior Frontend Engineer delivering client-facing H5 applications and multi-terminal collaborative sales tools.",
+        "actions": [
+          "Implemented master-slave dual-screen synchronization with live whiteboard drawing over TRTC and Instant Messaging.",
+          "Developed client-side canvas pixel manipulation to bypass html2canvas CSS filter limitations for dynamic logo theming.",
+          "Built in-browser policy preview with pdf.js paired with automated print-ready PDF generation toolchains."
+        ],
+        "impact": "Delivered sub-200ms real-time dual-screen synchronization and exported print-ready PDF policies across 100+ template variants."
+      },
+      {
+        "name": "Shenlong Online Exam & Marking System",
+        "period": "2021",
+        "role": "Frontend Module Owner for browser-based marking portal and high-concurrency exam evaluation systems.",
+        "actions": [
+          "Built offline-resilient batch uploads combining Aliyun OSS multipart upload with IndexedDB session caching.",
+          "Engineered in-browser annotation canvas intercepting mouse and keyboard events with vue-cropper and html2canvas.",
+          "Integrated real-time exam telemetry tracking candidate completion rates, active duration, and interaction metrics."
+        ],
+        "impact": "Enabled zero-loss upload resumption upon tab closures and supported teachers annotating thousands of answer sheets daily."
+      },
+      {
+        "name": "Chronic Disease Healthcare Platform",
+        "period": "2017 - 2021",
+        "role": "Full-Stack Engineer for doctor-patient consultation portals and real-time medical IoT telemetry infrastructure.",
+        "actions": [
+          "Built high-throughput Netty socket server capturing IoT biometric data streams, pushed via WebSocket to browser dashboards.",
+          "Integrated TIM Instant Messaging supporting rich medical case templates, clinical education, and media messaging.",
+          "Overhauled Vue Router navigation and browser history state to eliminate clinical form data loss across deep page transitions."
+        ],
+        "impact": "Monitored real-time patient vitals with sub-second WebSocket latency and achieved zero form data loss across complex clinical workflows."
+      }
+    ],
+    "skills": [
+      "Frontend & Canvas: Deep mastery of TypeScript, Angular, Vue, React, infinite canvas engines, dynamic schema configuration, and SSR/SEO.",
+      "AI Systems Engineering: Production expertise in Qwen fine-tuning, Ollama pipelines, semantic validation gates, error recovery, and Agent workflows.",
+      "Full-Stack & Data: Deep experience with Univer / Headless Workbook, ECharts, Yjs collaboration, Node.js, Python (Django), Java, and PostgreSQL.",
+      "Real-Time & Media: Production delivery of WebSocket, Netty, TRTC, TIM IM, canvas pixel manipulation, pdf.js, and automated PDF export toolchains.",
+      "Engineering Leadership & DevOps: Team leadership, code reviews, Nginx reverse proxies, Linux server environments, and CI/CD pipelines."
+    ],
+    "education": [
+      {
+        "school": "Wuhan Huaxia Institute of Technology",
+        "degree": "B.Eng. in Automation",
+        "period": "2010 - 2014"
+      }
+    ]
+  }
+}

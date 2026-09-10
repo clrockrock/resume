@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yan Zhong · Resume</title>
+<meta name="author" content="Yan Zhong">
+<meta name="description" content="Senior Full-Stack Engineer with 12 years of software engineering experience, specializing in AI applications, canvas engines, and complex web systems.">
+<meta name="keywords" content="Yan Zhong, Full-Stack Engineer, AI Applications, Canvas Engine, TypeScript, Angular, Vue, Node.js">
+<meta name="generator" content="Kami">
+<style>
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 500; font-style: normal; }
+
+  @page {
+    size: A4;
+    margin: 11mm 13mm 11mm 13mm;
+    background: #f5f4ed;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --parchment: #f5f4ed;
+    --ivory:     #faf9f5;
+    --border:    #e8e6dc;
+    --border-soft: #e5e3d8;
+    --near-black: #141413;
+    --dark-warm: #3d3d3a;
+    --olive:     #504e49;
+    --stone:     #6b6a64;
+    --brand:     #1B365D;
+    --brand-tint: #EEF2F7;
+
+    --serif: Charter, Georgia,
+             Palatino, "Times New Roman", serif;
+    --sans: var(--serif);
+    --mono:  "JetBrains Mono", "SF Mono", "Fira Code",
+             Consolas, Monaco, monospace;
+  }
+
+  html, body { background: var(--parchment); }
+
+  @media screen {
+    body { max-width: 210mm; margin: 0 auto; padding: 11mm 13mm; position: relative; }
+    .screen-actions {
+      position: fixed;
+      bottom: 20px;
+      right: 24px;
+      display: flex;
+      gap: 10px;
+      z-index: 100;
+    }
+    .btn-download {
+      background: var(--brand);
+      color: #faf9f5 !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-family: var(--sans);
+      font-size: 9.5pt;
+      font-weight: 500;
+      box-shadow: 0 4px 14px rgba(27, 54, 93, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn-download:hover {
+      background: #132742;
+      transform: translateY(-1px);
+    }
+    @media (max-width: 640px) {
+      body { padding: 16px 14px; }
+      .header { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .contact { text-align: left; }
+      .metrics { grid-template-columns: 1fr 1fr; gap: 12px 10px; }
+      .timeline { flex-direction: column; gap: 10px; }
+      .convictions { grid-template-columns: 1fr; gap: 14px; }
+      .proj-role { float: none; display: inline-block; margin-top: 4px; }
+      .skill-row { flex-direction: column; gap: 2px; }
+      .skill-label { width: auto; }
+      .screen-actions { bottom: 14px; right: 14px; }
+    }
+  }
+  @media print {
+    .screen-actions { display: none !important; }
+  }
+  body {
+    color: var(--near-black);
+    font-family: var(--serif);
+    font-size: 9.35pt;
+    line-height: 1.44;
+    letter-spacing: 0;
+    widows: 3;
+    orphans: 3;
+  }
+
+  .serif { font-family: var(--serif); }
+  .mono  { font-family: var(--mono); }
+
+  a { color: var(--brand); text-decoration: none; }
+
+  /* HEADER */
+  .header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 4.5mm;
+    padding-bottom: 2.2mm;
+    border-bottom: 0.6pt solid var(--border);
+  }
+  .header > div:first-child { flex-shrink: 0; }
+  .name {
+    font-family: var(--serif);
+    font-size: 25.5pt;
+    font-weight: 500;
+    letter-spacing: -0.2pt;
+    color: var(--near-black);
+    line-height: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 3mm;
+    white-space: nowrap;
+  }
+  .alias {
+    font-size: 13.5pt;
+    font-weight: 400;
+    color: var(--olive);
+  }
+  .contact {
+    text-align: right;
+    font-size: 8.9pt;
+    color: var(--stone);
+    line-height: 1.5;
+  }
+  .contact .role {
+    color: var(--brand);
+    font-size: 10.3pt;
+    font-weight: 500;
+  }
+  .contact .sep { color: var(--border); margin: 0 0.35em; }
+  .contact a { color: var(--dark-warm); }
+  .contact .loc { color: var(--olive); font-weight: 500; }
+
+  /* METRICS */
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 5mm;
+    margin-bottom: 3.8mm;
+  }
+  .metric {
+    padding: 1mm 0 1.2mm;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7mm;
+    min-width: 0;
+    break-inside: avoid;
+  }
+  .metric-value {
+    font-family: var(--serif);
+    font-size: 13pt;
+    font-weight: 500;
+    color: var(--brand);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .metric-label {
+    font-size: 8.8pt;
+    color: var(--olive);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  /* SECTION TITLE */
+  .section-title {
+    font-family: var(--serif);
+    font-size: 12.6pt;
+    font-weight: 500;
+    color: var(--near-black);
+    border-bottom: 0.5pt solid var(--border);
+    padding: 0 0 0.9mm 0;
+    margin: 5.6mm 0 2.2mm 0;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2.5mm;
+  }
+  .section-title .sub {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 8.9pt;
+    color: var(--stone);
+    letter-spacing: 0.2pt;
+  }
+  section:first-of-type .section-title { margin-top: 0; }
+  .page-break > .section-title { margin-top: 0; }
+
+  /* SUMMARY */
+  .summary { font-size: 9.2pt; line-height: 1.44; color: var(--near-black); }
+  .summary .hl { color: var(--brand); }
+
+  /* TIMELINE */
+  .timeline { display: flex; gap: 6.5mm; margin-bottom: 3.2mm; }
+  .tl-step { flex: 1; padding: 0.6mm 0; break-inside: avoid; }
+  .tl-top {
+    display: flex; align-items: baseline; gap: 1.8mm;
+    margin-bottom: 0.5mm;
+  }
+  .tl-year {
+    font-family: var(--serif);
+    font-size: 10.6pt; font-weight: 500;
+    color: var(--brand); line-height: 1;
+  }
+  .tl-head {
+    font-size: 10.3pt; font-weight: 500;
+    color: var(--near-black);
+  }
+  .tl-body { font-size: 8.8pt; color: var(--olive); line-height: 1.44; }
+
+  /* PROJECTS */
+  .project {
+    padding: 3.2mm 0;
+    break-inside: avoid;
+  }
+  .project:first-of-type {
+    padding-top: 1.5mm;
+  }
+  .proj-head {
+    display: block; margin-bottom: 0.9mm;
+  }
+  .proj-name {
+    font-family: var(--serif);
+    font-size: 11pt; font-weight: 500; color: var(--near-black);
+  }
+  .proj-kind { font-size: 10.3pt; color: var(--olive); margin-left: 1.2mm; }
+  .proj-role {
+    font-size: 8.6pt; color: var(--brand); font-weight: 500;
+    float: right; background: #EEF2F7;
+    padding: 0.4mm 1.6mm; border-radius: 2pt; letter-spacing: 0.3pt;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .proj-lines { display: table; width: 100%; margin-top: 0.4mm; }
+  .proj-row { display: table-row; }
+  .proj-label {
+    display: table-cell; width: 15mm;
+    font-size: 8.8pt; color: var(--brand);
+    font-weight: 500; letter-spacing: 0.4pt;
+    text-transform: uppercase;
+    padding: 0.5mm 0; vertical-align: top;
+  }
+  .proj-text {
+    display: table-cell; font-size: 9.15pt;
+    color: var(--near-black); line-height: 1.44;
+    padding: 0.2mm 0 0.5mm 1mm;
+  }
+  .proj-text .hl { color: var(--brand); font-weight: 500; }
+
+  /* PAGE 2 FORCE BREAK */
+  .page-break { break-before: page; }
+
+  /* CONVICTIONS */
+  .convictions {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3.5mm;
+    margin-top: 1.4mm;
+  }
+  .conv-card { padding: 0 1.5mm 0 0; break-inside: avoid; }
+  .conv-head {
+    font-family: var(--serif);
+    font-size: 9.8pt; font-weight: 500;
+    color: var(--near-black); margin-bottom: 0.8mm;
+    display: flex; align-items: baseline; gap: 1.8mm;
+  }
+  .conv-head .year {
+    color: var(--brand); font-weight: 500;
+    font-size: 8.8pt;
+    font-variant-numeric: tabular-nums;
+  }
+  .conv-body {
+    font-size: 8.8pt; color: var(--olive);
+    line-height: 1.42;
+  }
+  .conv-body .hl { color: var(--brand); }
+
+  /* SKILLS */
+  .skill-row {
+    display: flex; gap: 3mm; padding: 1.6mm 0;
+    border-bottom: 0.3pt dotted var(--border);
+    align-items: baseline;
+  }
+  .skill-row:last-of-type { border-bottom: none; }
+  .skill-label {
+    font-size: 8.8pt; font-weight: 500;
+    color: var(--brand); letter-spacing: 0.4pt;
+    text-transform: uppercase;
+    width: 36mm; flex-shrink: 0;
+    line-height: 1.35;
+  }
+  .skill-body { font-size: 9pt; color: var(--near-black); line-height: 1.42; flex: 1; }
+  .skill-body .em-brand { color: var(--brand); font-weight: 500; }
+
+  .no-break { break-inside: avoid; }
+
+  /* EDUCATION */
+  .edu-row {
+    display: flex; justify-content: space-between;
+    align-items: baseline; padding: 1.5mm 0;
+  }
+  .edu-row .school {
+    font-family: var(--serif);
+    font-weight: 500; font-size: 10.5pt;
+  }
+  .edu-row .major { color: var(--olive); font-size: 9.1pt; }
+  .edu-row .date { color: var(--stone); font-variant-numeric: tabular-nums; font-size: 8.8pt; white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ PAGE 1 ═══════════ -->
+
+<div class="header">
+  <div>
+    <div class="name serif">Yan Zhong <span class="alias">钟岩</span></div>
+  </div>
+  <div class="contact">
+    <span class="role">Senior Full-Stack Engineer · AI &amp; Web Platforms</span>
+    <br>
+    <a href="https://github.com/clrockrock">github.com/clrockrock</a>
+    <span class="sep">·</span>
+    <a href="mailto:noclrock@gmail.com">noclrock@gmail.com</a>
+    <span class="sep">·</span>
+    <span>+86 131 2999 0302</span>
+    <span class="sep">·</span>
+    <span class="loc">Wuhan, China</span>
+  </div>
+</div>
+<div class="metrics">
+  <div class="metric"><span class="metric-value serif">12 Yrs</span><span class="metric-label">Full-Stack &amp; Architecture</span></div>
+  <div class="metric"><span class="metric-value serif">5+</span><span class="metric-label">Enterprise Platforms Delivered</span></div>
+  <div class="metric"><span class="metric-value serif">99.5%</span><span class="metric-label">AI Pipeline Schema Validity</span></div>
+  <div class="metric"><span class="metric-value serif">60 FPS</span><span class="metric-label">Infinite Canvas Rendering</span></div>
+</div>
+
+<section>
+  <div class="section-title">Summary</div>
+  <div class="summary">
+    Senior Full-Stack Engineer with 12 years of software engineering experience, specializing in AI-native web applications, infinite canvas graphic engines, dynamic low-code platforms, and complex data visualization systems. Proven track record leading frontend teams and delivering resilient full-stack systems across Angular, Vue, React, TypeScript, Node.js, and Java.
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Experience<span class="sub">2014 - Present · 12 Years of Engineering Delivery</span></div>
+
+  <div class="timeline">
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2014 - 2017</div><div class="tl-head">Enterprise Foundations</div></div>
+      <div class="tl-body">Enterprise Foundations: Architected Spring AOP audit layers and RBAC systems.</div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2017 - 2023</div><div class="tl-head">Real-Time Systems</div></div>
+      <div class="tl-body">Real-Time Systems: Built IoT socket telemetry, TRTC co-browsing, and state.</div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-top"><div class="tl-year serif">2023 - Present</div><div class="tl-head">AI Systems &amp; Canvas</div></div>
+      <div class="tl-body">AI Systems &amp; Canvas: Spearheaded infinite canvas engine and Univer pipeline.</div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Aitubiao Studio &amp; Canvas Engine</span>
+      <span class="proj-kind">· 2023 - Present · AI Design &amp; Infinite Canvas</span>
+      <span class="proj-role">Tech Lead</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Frontend Lead &amp; Middle-Platform Lead for company's flagship enterprise AI content generation platform, powering AI PPT, dynamic dashboards, infographics, and online graphic production.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Architected core infinite canvas engine supporting zoom, pan, multi-selection, resizing, rulers, and z-index ordering. Designed dynamic property inspector unifying charts, geo-maps, shapes, rich text, and tables. Engineered SSR and structured SEO pipelines with AI workflows generating keywords and descriptions. Established AI Agent workflows (Cursor, Claude Code, Codex) for code understanding and automated refactoring.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Delivered <span class="hl">60 FPS</span> multi-element canvas rendering and unified dynamic configuration across 7 element types, reducing new element integration time by <span class="hl">60%</span>.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">AI Dashboard &amp; Univer Pipeline</span>
+      <span class="proj-kind">· 2023 - Present · Automated Generative Workflows</span>
+      <span class="proj-role">Lead Architect</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Lead Architect for automated generative data workflows transforming natural language prompts into production dashboards.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Integrated Headless Workbook (Univer) for in-memory data calculation, formula execution, and schema parsing. Fine-tuned Qwen models via Ollama local training pipelines for automated chart selection and field mapping. Implemented semantic validation, automated error recovery, and replanning loops to stabilize LLM outputs.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Achieved <span class="hl">99.5%</span> schema validity and cut generation failure rates through automated self-correction loops, establishing a dependable pipeline for production data synthesis.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Jingyunbao Smart Insurance Platform</span>
+      <span class="proj-kind">· 2021 - 2023 · Real-Time Collaborative Sales Tools</span>
+      <span class="proj-role">Senior Engineer</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Senior Frontend Engineer delivering client-facing H5 applications and multi-terminal collaborative sales tools.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Implemented master-slave dual-screen synchronization with live whiteboard drawing over TRTC and Instant Messaging. Developed client-side canvas pixel manipulation to bypass html2canvas CSS filter limitations for dynamic logo theming. Built in-browser policy preview with pdf.js paired with automated print-ready PDF generation toolchains.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Delivered <span class="hl">sub-200ms</span> real-time dual-screen synchronization and exported print-ready PDF policies across <span class="hl">100+&nbsp;template variants</span>, scaling to thousands of active daily consultations.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PAGE 2 ═══════════ -->
+
+<section class="page-break">
+  <div class="section-title">Selected Systems &amp; Engineering Delivery<span class="sub">Production-Grade Scale &amp; Resilience</span></div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Shenlong Online Exam &amp; Marking System</span>
+      <span class="proj-kind">· 2021 · High-Concurrency Educational Portal</span>
+      <span class="proj-role">Module Owner</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Frontend Module Owner for browser-based marking portal and high-concurrency exam evaluation systems.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Built offline-resilient batch uploads combining Aliyun OSS multipart upload with IndexedDB session caching. Engineered in-browser annotation canvas intercepting mouse and keyboard events with vue-cropper and html2canvas. Integrated real-time exam telemetry tracking candidate completion rates, active duration, and interaction metrics.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Enabled <span class="hl">zero-loss upload resumption</span> upon tab closures and supported teachers annotating <span class="hl">thousands of daily answer sheets</span> without data loss.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head">
+      <span class="proj-name serif">Chronic Disease Healthcare Platform</span>
+      <span class="proj-kind">· 2017 - 2021 · Clinical IoT &amp; Telemetry Infrastructure</span>
+      <span class="proj-role">Full-Stack Engineer</span>
+    </div>
+    <div class="proj-lines">
+      <div class="proj-row">
+        <div class="proj-label">Role</div>
+        <div class="proj-text">Full-Stack Engineer for doctor-patient consultation portals and real-time medical IoT telemetry infrastructure.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Actions</div>
+        <div class="proj-text">Built high-throughput Netty socket server capturing IoT biometric data streams, pushed via WebSocket to browser dashboards. Integrated TIM Instant Messaging supporting rich medical case templates, clinical education, and media messaging. Overhauled Vue Router navigation and browser history state to eliminate clinical form data loss across deep page transitions.</div>
+      </div>
+      <div class="proj-row">
+        <div class="proj-label">Impact</div>
+        <div class="proj-text">Monitored real-time patient vitals with sub-second <span class="hl">WebSocket latency</span> and achieved <span class="hl">zero form data loss</span> across complex clinical workflows.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Architectural Judgment &amp; Engineering Convictions</div>
+  <div class="convictions">
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2024</span>AI Pipelines as Compilers</div>
+      <div class="conv-body">
+        Treated generative AI as non-deterministic compilation: integrated Headless Workbook verification and schema-constrained decoding rather than raw prompt engineering, turning generative errors into automated recovery loops.
+      </div>
+    </div>
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2023</span>Infinite Canvas Coordinates</div>
+      <div class="conv-body">
+        Standardized coordinate spaces, viewport transformations, and hit-testing on the core canvas layer before feature expansion, allowing seamless integration of charts, SVG shapes, and tables without layout refactors.
+      </div>
+    </div>
+    <div class="conv-card">
+      <div class="conv-head"><span class="year">2021</span>Resilient Offline-First State</div>
+      <div class="conv-body">
+        Prioritized client-side local caching (IndexedDB) and multipart chunking over stateless HTTP requests, ensuring zero data loss during unstable network conditions or abrupt tab closures.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Core Skills</div>
+  <div class="skill-row">
+    <div class="skill-label">Frontend &amp; Canvas</div>
+    <div class="skill-body">Frontend &amp; Canvas: Deep mastery of <span class="em-brand">TypeScript, Angular, Vue, React</span>, infinite canvas engines, dynamic schema configuration, and SSR/SEO.</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">AI Engineering</div>
+    <div class="skill-body">AI Systems Engineering: Production expertise in <span class="em-brand">Qwen fine-tuning, Ollama pipelines</span>, semantic validation gates, error recovery, and Agent workflows.</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Full-Stack &amp; Data</div>
+    <div class="skill-body">Full-Stack &amp; Data: Deep experience with <span class="em-brand">Univer / Headless Workbook, ECharts</span>, Yjs collaboration, Node.js, Python (Django), Java, and PostgreSQL.</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">Real-Time &amp; Media</div>
+    <div class="skill-body">Real-Time &amp; Media: Production delivery of <span class="em-brand">WebSocket, Netty, TRTC</span>, TIM IM, canvas pixel manipulation, pdf.js, and automated PDF export toolchains.</div>
+  </div>
+  <div class="skill-row">
+    <div class="skill-label">DevOps &amp; Leadership</div>
+    <div class="skill-body">Engineering Leadership &amp; DevOps: Team leadership, code reviews, <span class="em-brand">Nginx reverse proxies, Linux server environments</span>, and CI/CD pipelines.</div>
+  </div>
+</section>
+
+<section class="no-break">
+  <div class="section-title">Education</div>
+  <div class="edu-row">
+    <div>
+      <span class="school serif">Wuhan Huaxia Institute of Technology</span>
+      <span class="major"> · B.Eng. in Automation · Rigorous foundation in control systems, embedded devices, and automation engineering.</span>
+    </div>
+    <div class="date">2010 - 2014</div>
+  </div>
+</section>
+
+<div class="screen-actions">
+  <a href="resume-en.pdf" download="Yan_Zhong_Resume.pdf" class="btn-download">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+    Download PDF
+  </a>
+</div>
+
+</body>
+</html>
