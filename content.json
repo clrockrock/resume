@@ -3,13 +3,17 @@
   "lang": "en",
   "brief": {
     "audience": "Hiring managers and engineering recruiters on LinkedIn for Senior Full-Stack and AI Application roles",
-    "job": "Earn interviews by proving architectural depth, infinite canvas expertise, and AI pipeline outcomes",
+    "job": "Earn interviews by proving enterprise AI Agent architectures, policy rule engines, and complex Web graphic platforms",
     "template": "resume-en",
-    "formats": ["html", "pdf"],
+    "formats": [
+      "html",
+      "pdf"
+    ],
     "page_target": 2,
     "narrative": "Scope first, then evidence, then fit",
     "required_facts": [
       "12 years experience",
+      "Nexus",
       "Aitubiao AI platform",
       "Univer integration",
       "Canvas engine",
@@ -24,36 +28,60 @@
   },
   "content": {
     "name": "Yan Zhong",
-    "title": "Senior Full-Stack Engineer · AI & Web Platforms",
+    "title": "Senior Full-Stack Architect · AI Agent & Web Platforms",
     "contact": "github.com/clrockrock · noclrock@gmail.com · +86 131 2999 0302 · Wuhan, China",
-    "summary": "Senior Full-Stack Engineer with 12 years of software engineering experience, specializing in AI-native web applications, infinite canvas graphic engines, dynamic low-code platforms, and complex data visualization systems. Proven track record leading frontend teams and delivering resilient full-stack systems across Angular, Vue, React, TypeScript, Node.js, and Java.",
+    "summary": "Senior Full-Stack Engineer & Architect with 12 years of experience, specializing in enterprise AI Agent architectures, policy rule engines, infinite canvas graphic systems, and complex data platforms. Proven track record architecting distributed microservices, LangGraph state machine workflows, MCP tool routing, and WASM decision models across TypeScript, Node.js, NestJS, React, Vue, and Angular.",
     "metrics": [
-      { "value": "12 Yrs", "label": "Full-Stack & Architecture" },
-      { "value": "5+", "label": "Enterprise Platforms Delivered" },
-      { "value": "99.5%", "label": "AI Pipeline Schema Validity" },
-      { "value": "60 FPS", "label": "Infinite Canvas Rendering" }
+      {
+        "value": "12 Yrs",
+        "label": "Full-Stack & Architecture"
+      },
+      {
+        "value": "5+",
+        "label": "Enterprise Platforms Delivered"
+      },
+      {
+        "value": "99.5%",
+        "label": "AI Pipeline Schema Validity"
+      },
+      {
+        "value": "60 FPS",
+        "label": "Infinite Canvas Rendering"
+      }
     ],
     "timeline": [
       {
-        "period": "2014 - 2017",
-        "milestone": "Enterprise Foundations: Architected Spring AOP audit layers and RBAC systems."
+        "period": "2014 - 2021",
+        "milestone": "Enterprise Systems: Architected RBAC layers, Spring AOP, and Netty IoT streams."
       },
       {
-        "period": "2017 - 2023",
-        "milestone": "Real-Time Systems: Built IoT socket telemetry, TRTC co-browsing, and state."
+        "period": "2021 - 2026",
+        "milestone": "Graphic & AI Pipelines: Spearheaded canvas engine and Univer dashboard pipeline."
       },
       {
-        "period": "2023 - Present",
-        "milestone": "AI Systems & Canvas: Spearheaded infinite canvas engine and Univer pipeline."
+        "period": "2026 - Present",
+        "milestone": "AI Agent Platforms: Architected Nexus microservices and LangGraph workflows."
       }
     ],
     "projects": [
       {
-        "name": "Aitubiao Studio & Canvas Engine",
-        "period": "2023 - Present",
-        "role": "Frontend Lead & Middle-Platform Lead for enterprise AI content generation platform serving AI PPT, dashboards, and infographics.",
+        "name": "Nexus AI Agent Platform & Tiered Cultivation",
+        "period": "2026 - Present",
+        "role": "Lead Architect & Full-Stack Lead for enterprise AI Agent microservices platform and high-tech enterprise evaluation engine.",
         "actions": [
-          "Architected infinite canvas engine supporting zoom, pan, multi-selection, resizing, rulers, and z-index ordering.",
+          "Built distributed microservice cluster using Nx Monorepo and NestJS, integrating Model Context Protocol (MCP) standards for dynamic tool routing.",
+          "Engineered LangGraph state machines with Human-in-the-Loop (HITL) entity disambiguation to eliminate factual hallucinations.",
+          "Built Crawlee data pipelines with 30KB defensive tool quotas, injecting verified facts into blackboards.",
+          "Integrated Zen Engine WASM runtime for sub-second policy decision evaluation and immutable audit snapshots."
+        ],
+        "impact": "Delivered deterministic AI state machines with sub-second streaming and seamless recovery, evaluating 300+ atomic indicators across policies."
+      },
+      {
+        "name": "Aitubiao Studio & Canvas Engine",
+        "period": "2023 - 2026",
+        "role": "Frontend & Middle-Platform Lead for enterprise AI content platform, powering AI PPT and graphic production.",
+        "actions": [
+          "Architected core infinite canvas engine supporting zoom, pan, multi-selection, resizing, rulers, and z-index ordering.",
           "Designed dynamic property inspector unifying charts, geo-maps, shapes, rich text, and tables.",
           "Engineered SSR and structured SEO pipelines with AI workflows generating keywords and descriptions."
         ],
@@ -61,14 +89,14 @@
       },
       {
         "name": "AI Dashboard & Univer Pipeline",
-        "period": "2023 - Present",
+        "period": "2023 - 2026",
         "role": "Lead Architect for automated generative data workflows transforming natural language prompts into production dashboards.",
         "actions": [
           "Integrated Headless Workbook (Univer) for in-memory data calculation, formula execution, and schema parsing.",
           "Fine-tuned Qwen models via Ollama local training pipelines for automated chart selection and field mapping.",
           "Implemented semantic validation, automated error recovery, and replanning loops to stabilize LLM outputs."
         ],
-        "impact": "Achieved 99.5% schema validity and cut generation failure rates through automated self-correction loops."
+        "impact": "Achieved 99.5% schema validity and cut generation failure rates through automated self-correction loops, establishing a dependable pipeline for production data synthesis."
       },
       {
         "name": "Jingyunbao Smart Insurance Platform",
@@ -79,18 +107,7 @@
           "Developed client-side canvas pixel manipulation to bypass html2canvas CSS filter limitations for dynamic logo theming.",
           "Built in-browser policy preview with pdf.js paired with automated print-ready PDF generation toolchains."
         ],
-        "impact": "Delivered sub-200ms real-time dual-screen synchronization and exported print-ready PDF policies across 100+ template variants."
-      },
-      {
-        "name": "Shenlong Online Exam & Marking System",
-        "period": "2021",
-        "role": "Frontend Module Owner for browser-based marking portal and high-concurrency exam evaluation systems.",
-        "actions": [
-          "Built offline-resilient batch uploads combining Aliyun OSS multipart upload with IndexedDB session caching.",
-          "Engineered in-browser annotation canvas intercepting mouse and keyboard events with vue-cropper and html2canvas.",
-          "Integrated real-time exam telemetry tracking candidate completion rates, active duration, and interaction metrics."
-        ],
-        "impact": "Enabled zero-loss upload resumption upon tab closures and supported teachers annotating thousands of answer sheets daily."
+        "impact": "Delivered sub-200ms real-time dual-screen synchronization and exported print-ready PDF policies across 100+ template variants, scaling to thousands of active daily consultations."
       },
       {
         "name": "Chronic Disease Healthcare Platform",
@@ -106,10 +123,10 @@
     ],
     "skills": [
       "Frontend & Canvas: Deep mastery of TypeScript, Angular, Vue, React, infinite canvas engines, dynamic schema configuration, and SSR/SEO.",
-      "AI Systems Engineering: Production expertise in Qwen fine-tuning, Ollama pipelines, semantic validation gates, error recovery, and Agent workflows.",
-      "Full-Stack & Data: Deep experience with Univer / Headless Workbook, ECharts, Yjs collaboration, Node.js, Python (Django), Java, and PostgreSQL.",
+      "AI Agent Systems: Production expertise in LangGraph state machines, MCP standard protocol, HITL entity disambiguation, and Qwen fine-tuning.",
+      "Full-Stack & Rule Engines: Deep experience with NestJS, Node.js, Zen Engine (WASM), Univer memory calculation, Prisma, PostgreSQL, and Redis.",
       "Real-Time & Media: Production delivery of WebSocket, Netty, TRTC, TIM IM, canvas pixel manipulation, pdf.js, and automated PDF export toolchains.",
-      "Engineering Leadership & DevOps: Team leadership, code reviews, Nginx reverse proxies, Linux server environments, and CI/CD pipelines."
+      "Architecture & Leadership: Team leadership, Nx Monorepo governance, Zod SSOT contracts, RFC 7807 error standards, and CI/CD automation."
     ],
     "education": [
       {

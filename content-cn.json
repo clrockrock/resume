@@ -3,13 +3,17 @@
   "lang": "cn",
   "brief": {
     "audience": "技术招聘主管与中高级架构师岗位面试官",
-    "job": "通过展现自由画布底层引擎架构与工业级AI链路落地成果赢得面试机会",
+    "job": "通过展现企业级AI Agent状态机架构、政策规则引擎与复杂Web图形中台落地成果赢得面试机会",
     "template": "resume",
-    "formats": ["html", "pdf"],
+    "formats": [
+      "html",
+      "pdf"
+    ],
     "page_target": 2,
     "narrative": "架构定位先行，数据结果闭环，工程沉淀支撑",
     "required_facts": [
-      "12年工作经验",
+      "12年",
+      "Nexus",
       "爱图表Aitubiao",
       "Univer大屏",
       "自由画布基座",
@@ -24,51 +28,75 @@
   },
   "content": {
     "name": "钟岩",
-    "title": "全栈工程师 · AI应用 & Web图形平台",
+    "title": "全栈工程师 / 架构师 · AI Agent底座 & Web图形平台",
     "contact": "github.com/clrockrock · noclrock@gmail.com · 13129990302 · 武汉",
-    "summary": "拥有 12 年软件研发经验，聚焦 AI 应用落地、自由画布图形引擎、动态配置面板与复杂数据可视化体系建设。长期担任前端小组长及中台业务组组长，主导核心架构设计与工程化演进，精通 Angular、Vue、React、TypeScript、Node.js 及 Java 等技术栈。",
+    "summary": "拥有 12 年软件开发与全栈架构经验，近年深度聚焦企业级 AI Agent 架构演进、政策规则引擎、复杂在线编辑器与数据中台建设。主导微服务集群搭建、LangGraph 状态机编排、MCP 协议集成与 Zen Engine 决策流转，精通 TypeScript、Node.js、NestJS、React、Vue 及 Angular 等技术栈。",
     "metrics": [
-      { "value": "12年", "label": "全栈与架构研发经验" },
-      { "value": "5+", "label": "核心中后台与AI系统交付" },
-      { "value": "99.5%", "label": "AI大屏链路有效率" },
-      { "value": "60 FPS", "label": "自由画布流畅渲染" }
+      {
+        "value": "12年",
+        "label": "全栈与架构研发经验"
+      },
+      {
+        "value": "5+",
+        "label": "核心中后台与AI系统交付"
+      },
+      {
+        "value": "99.5%",
+        "label": "AI大屏链路有效率"
+      },
+      {
+        "value": "60 FPS",
+        "label": "自由画布流畅渲染"
+      }
     ],
     "timeline": [
       {
-        "period": "2014 - 2017",
-        "milestone": "企业架构沉淀：主导RBAC权限体系与Spring AOP审计系统建设。"
+        "period": "2014 - 2021",
+        "milestone": "企业底座与实时通信：主导RBAC鉴权体系与Netty IoT遥测管道。"
       },
       {
-        "period": "2017 - 2023",
-        "milestone": "实时交互协同：攻坚IoT遥测管道、TRTC双端同屏与离线状态。"
+        "period": "2021 - 2026",
+        "milestone": "图形基座与数据计算：主导自由画布底层引擎与Univer大屏链路。"
       },
       {
-        "period": "2023 - 至今",
-        "milestone": "AI系统与图形基座：主导自由画布底层引擎与Univer大屏链路。"
+        "period": "2026 - 至今",
+        "milestone": "AI Agent与规则中台：主导Nexus微服务底座、LangGraph状态机与梯度培育。"
       }
     ],
     "projects": [
       {
+        "name": "Nexus AI Agent 与企业梯度培育系统",
+        "period": "2026 - 至今",
+        "role": "全栈负责人 / 架构师，主导企业级 AI Agent 微服务底座与梯度培育中台的架构演进与核心研发。",
+        "actions": [
+          "基于 Nx Monorepo 与 NestJS 搭建分布式服务集群，全面接入 MCP 标准，实现企业多维切面能力工具化解耦与动态路由。",
+          "基于 LangGraph 设计状态图流转与分布式会话持久化，利用中断与恢复原语实现人机协同实体消歧，从源头切断实体漂移与幻觉放大。",
+          "搭建 Crawlee 采集清洗管道，沉淀企业全景事实底座，制定 30KB 防御性配额治理并作为事实黑板前置注入。",
+          "抽象梯度培育 2.0 领域模型，引入 Zen Engine 基于 WASM 实现毫秒级政策规则计算与不可变评测快照。"
+        ],
+        "impact": "构建高确定性企业级 AI 状态机，毫秒级流式响应且会话无损自愈，支撑 300+ 原子指标与多政策跨场景评测。"
+      },
+      {
         "name": "爱图表Aitubiao与画布引擎",
-        "period": "2023 - 至今",
+        "period": "2023 - 2026",
         "role": "担任前端小组长及中台业务组组长，负责公司旗舰级在线设计与AI内容生成平台核心前端架构，统筹需求拆解与技术评审。",
         "actions": [
           "主导自由画布底层交互基座建设，覆盖画布缩放、平移拖拽、多选区、尺寸控制、刻度尺与复杂元素层级管理等能力。",
           "设计统一动态属性配置体系统一管理图表、地图、文本、图片、表格、形状等7类复杂元素，极大提升复用效率。",
           "推动模板页SSR与SEO优化，结合AI工作流批量生成关键词与描述；探索AI Agent流程（Cursor、Claude Code）辅助重构审查。"
         ],
-        "impact": "实现复杂多元素自由画布在60 FPS下流畅渲染，7类元素配置复用率达100%，新元素接入研发周期缩短60%。"
+        "impact": "实现复杂多元素自由画布在 60 FPS 下流畅渲染，7类元素配置复用率达 100%，新元素接入研发周期缩短 60%。"
       },
       {
         "name": "AI数据大屏与Univer计算链路",
-        "period": "2023 - 至今",
+        "period": "2023 - 2026",
         "role": "主导自然语言向企业级高可靠数据大屏转化的核心数据提取、公式执行与智能可视化链路建设。",
         "actions": [
           "在Dashboard中深度接入Headless Workbook与Univer，完成数据抽取、公式计算、图表规划与样式编排。",
           "基于Qwen小模型微调与Ollama本地审核链路，提升图表类型推荐与字段映射质量。",
           "建立语义审核、失败恢复与动态重规划反馈闭环，增强AI生成结果的可控性与稳定性。"
         ],
-        "impact": "AI大屏生成Schema校验通过率提升至99.5%，通过自动自纠错机制消除生成链路中的不可逆失败。"
+        "impact": "AI大屏生成Schema校验通过率提升至 99.5%，通过自动自纠错机制消除生成链路中的不可逆失败。"
       },
       {
         "name": "鲸云保智能展业平台",
@@ -79,18 +107,7 @@
           "利用前端Canvas像素级图像算法绕过html2canvas对CSS3滤镜支持缺陷，实现不同模板下Logo动态染色。",
           "打通pdf.js预览与wkhtmltopdf离线工具链，支持导出高保真打印PDF文件。"
         ],
-        "impact": "实现低于200ms低延迟双端实时同屏交互，支撑100+款模板的名片生成与离线保单批量导出。"
-      },
-      {
-        "name": "神龙在线阅卷与教学系统",
-        "period": "2021",
-        "role": "前端模块负责人，主导在线答题卡扫描批阅与高并发教学考核平台建设。",
-        "actions": [
-          "结合阿里云OSS分片断点续传与IndexedDB数据库开发恢复机制，支持页面关闭后无缝续传。",
-          "封装vue-cropper截图插件并劫持鼠标键盘事件，实现答题卡批注、复制粘贴与画质增强合成。",
-          "设计通用数据上报组件对考生答题耗时、视频播放完播率等核心业务数据进行埋点采集。"
-        ],
-        "impact": "实现答题卡上传网络中断时的零丢失秒级断点恢复，每日支撑教师在线批注数万张答题卡。"
+        "impact": "实现低于 200ms 低延迟双端实时同屏交互，支撑 100+款模板 的名片生成与离线保单批量导出。"
       },
       {
         "name": "黄石爱康慢病管理系统",
@@ -101,15 +118,15 @@
           "整合TIM即时通讯支持图文音视频及病例患教专有富媒体消息模板。",
           "重写Vue Router与浏览器历史状态管理方法，配合keep-alive彻底解决多级跳转表单数据丢失。"
         ],
-        "impact": "实现体征数据毫秒级WebSocket推送与动态图表渲染，达成复杂临床多级流转中零表单状态丢失。"
+        "impact": "实现体征数据毫秒级 WebSocket推送 与动态图表渲染，达成复杂临床多级流转中 零表单状态丢失。"
       }
     ],
     "skills": [
-      "前端架构与画布引擎：精通TypeScript、Angular、Vue、React、自由画布底层算法、动态低代码面板与SSR/SEO架构。",
-      "AI工程与Agent提效：精通Qwen模型微调、Ollama本地链路、语义校验门禁、自动化自愈闭环与AI Agent研发流程。",
-      "全栈架构与数据计算：深入掌握Univer/Headless Workbook内存计算、ECharts、Yjs协同、Node.js与Java。",
-      "实时通信与媒体处理：精通WebSocket、Netty、TRTC、TIM IM、Canvas像素图像操作、pdf.js与自动化导出工具链。",
-      "工程领导与运维保障：具备小组技术管理经验，熟练掌握Nginx规则编排、Linux排错救火与自动化CI/CD流水线。"
+      "前端架构与画布引擎：精通 TypeScript、Angular、Vue、React、自由画布底层算法、动态低代码面板与SSR/SEO架构。",
+      "AI Agent与前沿工程：精通 LangGraph状态机、MCP标准协议、人机协同（HITL）实体消歧、Qwen微调与大模型防幻觉治理。",
+      "全栈架构与规则引擎：深入掌握 NestJS、Node.js、Zen Engine (WASM)、Univer内存计算、Prisma、PostgreSQL与Redis。",
+      "实时通信与媒体处理：精通 WebSocket、Netty、TRTC、TIM IM、Canvas像素图像操作、pdf.js与自动化导出工具链。",
+      "架构治理与工程规范：具备技术管理经验，精通 Nx Monorepo分层、Zod SSOT契约、统一错误响应与自动化CI/CD流水线。"
     ],
     "education": [
       {

@@ -1,6 +1,6 @@
 # 钟岩 (Yan Zhong) · 双语个人简历 / Resume
 
-> Senior Full-Stack Engineer · AI & Web Platforms / 全栈工程师 · AI应用 & Web图形平台
+> Senior Full-Stack Architect · AI Agent & Web Platforms / 全栈工程师 / 架构师 · AI Agent底座 & Web图形平台
 
 - 🌐 **Online Web Resumes (双语在线简历)**:
   - 🇺🇸 **English Version**: [https://clrockrock.github.io/resume/](https://clrockrock.github.io/resume/)
@@ -16,9 +16,9 @@
 
 ## 个人概况 / About
 
-拥有 12 年软件研发经验的全栈工程师，聚焦 AI 应用落地、自由画布图形引擎、动态配置面板与复杂数据可视化体系建设。
+拥有 12 年软件研发经验的全栈工程师 / 架构师，深度聚焦企业级 AI Agent 架构演进、政策规则引擎、自由画布图形引擎与复杂数据中台建设。
 
-12-year Senior Full-Stack Engineer specializing in AI-native web applications, infinite canvas graphic engines, dynamic low-code platforms, and complex data visualization systems.
+12-year Senior Full-Stack Engineer & Architect specializing in enterprise AI Agent architectures, policy rule engines, infinite canvas graphic systems, and complex data platforms.
 
 排版完全遵循 [Kami](https://github.com/tw93/kami) 纸质美学体系（英文使用 Charter 衬线字体，中文使用仓耳今楷02，暖米色纸张 `#f5f4ed` 与沉稳墨蓝 `#1B365D` 强调色，严格双页 A4 黄金平衡）。
 
