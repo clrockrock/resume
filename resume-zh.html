@@ -393,6 +393,22 @@
   }
   .edu-row .major { color: var(--olive); font-size: 9.2pt; }
   .edu-row .date { color: var(--stone); font-variant-numeric: tabular-nums; font-size: 8.9pt; white-space: nowrap; }
+  @media print {
+    section:not(.page-break) > .project { padding: 2.0mm 0; }
+    section:not(.page-break) > .project:first-of-type { padding-top: 1.8mm; }
+  }
+  @media screen and (max-width: 640px) {
+    .name { white-space: normal; }
+    .contact { min-width: 0; }
+    .tl-top { flex-wrap: wrap; }
+    .convictions { grid-template-columns: 1fr; }
+    .conv-card, .tl-step { min-width: 0; }
+    .skill-row > * { min-width: 0; }
+    .metric-label { white-space: normal; }
+    .proj-role { float: none; }
+    .edu-row { flex-wrap: wrap; }
+    .edu-row > div { min-width: 0; }
+  }
 </style>
 </head>
 <body>
@@ -426,7 +442,7 @@
 <section>
   <div class="section-title">个人优势</div>
   <div class="summary">
-    拥有 12 年软件开发与全栈架构经验，近年深度聚焦企业级 AI Agent 架构演进、政策规则引擎、复杂在线编辑器与数据中台建设。主导微服务集群搭建、LangGraph 状态机编排、MCP 协议集成与 Zen Engine 决策流转，精通 TypeScript、Node.js、NestJS、React、Vue 及 Angular 等技术栈。
+    12 年全栈研发经验。加入湖北科惠通后负责业务系统交付与 AI 工具研发。政策申报助手基于 Electron、React、Node.js 与 MCP 处理材料核验和附件合订，已完成 Mac / Windows 内测包；同一份 600 页合成附件冷缓存导出耗时由 9.74 秒降至 6.15 秒。此前带队研发在线设计、自由画布和数据可视化平台，并参与医疗 IoT 系统建设。
   </div>
 </section>
 
@@ -443,30 +459,30 @@
       <div class="tl-body">图形基座与数据计算：主导自由画布底层引擎与Univer大屏链路。</div>
     </div>
     <div class="tl-step">
-      <div class="tl-top"><div class="tl-year serif">2026 - 至今</div><div class="tl-head">AI Agent与规则中台</div></div>
-      <div class="tl-body">AI Agent与规则中台：主导Nexus微服务底座、LangGraph状态机与梯度培育。</div>
+      <div class="tl-top"><div class="tl-year serif">2026 - 至今</div><div class="tl-head">湖北科惠通 · 业务与 AI</div></div>
+      <div class="tl-body">科派派多端整合一周上线；经营中台完成首批演示；AI 阅卷辅助 5 场考试、370 份答卷。</div>
     </div>
   </div>
 
   <div class="project">
-    <div class="proj-head">
-      <span class="proj-name serif">Nexus AI Agent 与企业梯度培育系统</span>
-      <span class="proj-kind">· 2026 - 至今 · AI Agent底座与梯度培育中台</span>
-      <span class="proj-role">全栈负责人 &amp; 架构师</span>
-    </div>
+    <div class="proj-head"><span class="proj-name serif">技术合同登记与科创业务交付</span>
+      <span class="proj-kind">· 2026 - 至今 · 湖北科惠通</span>
+      <span class="proj-role">项目负责人</span></div>
     <div class="proj-lines">
-      <div class="proj-row">
-        <div class="proj-label">角色</div>
-        <div class="proj-text">全栈负责人 / 架构师，主导企业级 AI Agent 微服务底座与梯度培育中台的架构演进与核心研发。</div>
-      </div>
-      <div class="proj-row">
-        <div class="proj-label">动作</div>
-        <div class="proj-text">基于 Nx Monorepo 与 NestJS 搭建分布式服务集群，全面接入 MCP 标准，实现企业多维切面能力工具化解耦与动态路由。基于 LangGraph 设计状态图流转与分布式会话持久化，利用中断与恢复原语实现人机协同实体消歧，从源头切断实体漂移与幻觉放大。搭建 Crawlee 采集清洗管道，沉淀企业全景事实底座，制定 30KB 防御性配额治理并作为事实黑板前置注入。抽象梯度培育 2.0 领域模型，引入 Zen Engine 基于 WASM 实现毫秒级政策规则计算与不可变评测快照。</div>
-      </div>
-      <div class="proj-row">
-        <div class="proj-label">结果</div>
-        <div class="proj-text">构建高确定性企业级 AI 状态机，毫秒级流式响应且会话无损自愈，支撑 <span class="hl">300+</span> 原子指标与多政策跨场景评测。</div>
-      </div>
+      <div class="proj-row"><div class="proj-label">角色</div><div class="proj-text">试用期（7–8 月）担任技术合同登记项目负责人，负责需求、分工及上线；另负责科创管家订单支付模块。</div></div>
+      <div class="proj-row"><div class="proj-label">动作</div><div class="proj-text">独立开发 Spring Boot 核心后端，主责 React 后台及小程序后期优化；首次串联证书自动签发、Codeup CI 与 Docker 部署。科创管家覆盖支付、回单核验、通知与发票。</div></div>
+      <div class="proj-row"><div class="proj-label">结果</div><div class="proj-text">合同登记系统 <span class="hl">8 月 24 日</span>生产发布，小程序 <span class="hl">8 月 29 日</span>上线。科创管家完成真实微信扫码支付联调，待正式业务接入。</div></div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head"><span class="proj-name serif">Nexus AI Agent 与企业梯度培育系统</span>
+      <span class="proj-kind">· 2026 · 研发原型</span>
+      <span class="proj-role">Agent 框架研发</span></div>
+    <div class="proj-lines">
+      <div class="proj-row"><div class="proj-label">角色</div><div class="proj-text">承接技术总监的 Agent 框架与政策指标研究，完成首版演示。</div></div>
+      <div class="proj-row"><div class="proj-label">动作</div><div class="proj-text">以 Nx、NestJS、MCP 和 LangGraph 编排工具，通过会话中断引入人工消歧；用 Crawlee 采集资料、Zen Engine / JDM 决策表计算政策指标。</div></div>
+      <div class="proj-row"><div class="proj-label">结果</div><div class="proj-text">完成可演示原型，未上线；梳理 <span class="hl">302 项</span>指标，研究版本声明 <span class="hl">233 项</span>，核验名单覆盖 <span class="hl">739 家企业</span>。</div></div>
     </div>
   </div>
 
@@ -571,7 +587,7 @@
     <div class="conv-card">
       <div class="conv-head"><span class="year">2026</span>人机协同与状态机消歧</div>
       <div class="conv-body">
-        大模型推理绝不能孤立依赖脆弱的 Prompt 概率。通过 LangGraph 中断原语构建人机协同控制点锁定强实体引用，方能根除实体幻觉。
+        遇到企业同名和资料冲突时，通过 LangGraph 中断机制引入人工确认，将事实来源与政策规则计算分开，保留可复查的依据。
       </div>
     </div>
     <div class="conv-card">
@@ -620,7 +636,7 @@
       <span class="school serif">华夏理工学院</span>
       <span class="major"> · 自动化 · 本科 · 扎实的控制理论、嵌入式系统与自动化工程底蕴。</span>
     </div>
-    <div class="date">2010 - 2014</div>
+    <div class="date">2010.09 - 2014.06</div>
   </div>
 </section>
 

@@ -9,6 +9,7 @@
 <meta name="keywords" content="Yan Zhong, Full-Stack Engineer, AI Applications, Canvas Engine, TypeScript, Angular, Vue, Node.js">
 <meta name="generator" content="Kami">
 <style>
+  @font-face { font-family: "Charter"; src: local("Charter"), url("fonts/charter_regular.woff2") format("woff2"); font-weight: 400 500; font-style: normal; }
   @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 400; font-style: normal; }
   @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 500; font-style: normal; }
 
@@ -368,6 +369,23 @@
   }
   .edu-row .major { color: var(--olive); font-size: 9.1pt; }
   .edu-row .date { color: var(--stone); font-variant-numeric: tabular-nums; font-size: 8.8pt; white-space: nowrap; }
+  @media print { .screen-actions { display: none !important; } }
+  @media print {
+    section:not(.page-break) > .project { padding: 0.9mm 0; }
+    section:not(.page-break) > .project:first-of-type { padding-top: 1.5mm; }
+  }
+  @media screen and (max-width: 640px) {
+    .name { white-space: normal; }
+    .contact { min-width: 0; }
+    .tl-top { flex-wrap: wrap; }
+    .convictions { grid-template-columns: 1fr; }
+    .conv-card, .tl-step { min-width: 0; }
+    .skill-row > * { min-width: 0; }
+    .metric-label { white-space: normal; }
+    .proj-role { float: none; }
+    .edu-row { flex-wrap: wrap; }
+    .edu-row > div { min-width: 0; }
+  }
 </style>
 </head>
 <body>
@@ -400,7 +418,7 @@
 <section>
   <div class="section-title">Summary</div>
   <div class="summary">
-    Senior Full-Stack Engineer &amp; Architect with 12 years of experience, specializing in enterprise AI Agent architectures, policy rule engines, infinite canvas graphic systems, and complex data platforms. Proven track record architecting distributed microservices, LangGraph state machine workflows, MCP tool routing, and WASM decision models across TypeScript, Node.js, NestJS, React, Vue, and Angular.
+    Full-stack architect with 12 years in software development. At Hubei Kehuitong, built a grant application assistant (Electron, React, Node.js, MCP) for evidence checks and annex assembly. Internal Mac / Windows builds; cold-cache export of one synthetic 600-page annex fell from 9.74 to 6.15 seconds. Earlier work covers graphics, dashboards and medical IoT.
   </div>
 </section>
 
@@ -417,30 +435,30 @@
       <div class="tl-body">Graphic &amp; AI Pipelines: Spearheaded canvas engine and Univer dashboard pipeline.</div>
     </div>
     <div class="tl-step">
-      <div class="tl-top"><div class="tl-year serif">2026 - Present</div><div class="tl-head">AI Agent Platforms</div></div>
-      <div class="tl-body">AI Agent Platforms: Architected Nexus microservices and LangGraph workflows.</div>
+      <div class="tl-top"><div class="tl-year serif">2026 - Present</div><div class="tl-head">Kehuitong: Delivery &amp; AI</div></div>
+      <div class="tl-body">One-week multi-app Kepaipai launch; management hub prototype; assisted grading of 370 answer sheets across five exams.</div>
     </div>
   </div>
 
   <div class="project">
-    <div class="proj-head">
-      <span class="proj-name serif">Nexus AI Agent Platform &amp; Tiered Cultivation</span>
-      <span class="proj-kind">· 2026 - Present · AI Agent Microservices &amp; Rule Platform</span>
-      <span class="proj-role">Lead Architect</span>
-    </div>
+    <div class="proj-head"><span class="proj-name serif">Technology Contract Registration</span>
+      <span class="proj-kind">· 2026 - Present · Hubei Kehuitong</span>
+      <span class="proj-role">Project lead</span></div>
     <div class="proj-lines">
-      <div class="proj-row">
-        <div class="proj-label">Role</div>
-        <div class="proj-text">Lead Architect &amp; Full-Stack Lead for enterprise AI Agent microservices platform and high-tech enterprise evaluation engine.</div>
-      </div>
-      <div class="proj-row">
-        <div class="proj-label">Actions</div>
-        <div class="proj-text">Built distributed microservice cluster using Nx Monorepo and NestJS, integrating Model Context Protocol (MCP) standards for dynamic tool routing. Engineered LangGraph state machines with Human-in-the-Loop (HITL) entity disambiguation to eliminate factual hallucinations. Built Crawlee data pipelines with 30KB defensive tool quotas, injecting verified facts into blackboards. Integrated Zen Engine WASM runtime for sub-second policy decision evaluation and immutable audit snapshots.</div>
-      </div>
-      <div class="proj-row">
-        <div class="proj-label">Impact</div>
-        <div class="proj-text">Delivered deterministic AI state machines with sub-second streaming and seamless recovery, evaluating <span class="hl">300+</span> atomic indicators across policies.</div>
-      </div>
+      <div class="proj-row"><div class="proj-label">Role</div><div class="proj-text">Led contract registration in Jul–Aug during probation (requirements, task allocation, release); also owned science services portal orders and payments.</div></div>
+      <div class="proj-row"><div class="proj-label">Actions</div><div class="proj-text">Built the core Spring Boot backend, most React admin features and later mini-program improvements. Introduced automated certificates, Codeup CI and Docker deployment. Built payment, receipt, notification and invoice interfaces.</div></div>
+      <div class="proj-row"><div class="proj-label">Impact</div><div class="proj-text">Released management software <span class="hl">August 24</span> and mini-program <span class="hl">August 29</span>. Integrated live WeChat QR payments for the science services portal; formal business integration is pending.</div></div>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="proj-head"><span class="proj-name serif">Nexus AI Agent Platform &amp; Tiered Cultivation</span>
+      <span class="proj-kind">· 2026 · R&amp;D prototype</span>
+      <span class="proj-role">Agent framework R&amp;D</span></div>
+    <div class="proj-lines">
+      <div class="proj-row"><div class="proj-label">Role</div><div class="proj-text">Developed the first agent framework and policy assessment demo for the technical director.</div></div>
+      <div class="proj-row"><div class="proj-label">Actions</div><div class="proj-text">Coordinated Nx/NestJS/MCP tools with LangGraph and session interrupts for human entity resolution; used Crawlee for evidence and Zen Engine/JDM decision tables for policy scoring.</div></div>
+      <div class="proj-row"><div class="proj-label">Impact</div><div class="proj-text">Research demo, not in production. Mapped <span class="hl">302 indicators</span> (<span class="hl">233 declared</span> in the research version); verification list covered <span class="hl">739 companies</span>.</div></div>
     </div>
   </div>
   <div class="project">
@@ -542,7 +560,7 @@
     <div class="conv-card">
       <div class="conv-head"><span class="year">2026</span>HITL &amp; State Machine Disambiguation</div>
       <div class="conv-body">
-        Agent reasoning cannot rely on prompt luck. Designing Human-in-the-Loop breakpoints via LangGraph interrupts locks canonical entity references and eliminates hallucination at the source.
+        Use LangGraph interrupts to involve people when company names or records conflict. Separate source evidence from policy calculations so decisions can be checked.
       </div>
     </div>
     <div class="conv-card">
@@ -591,7 +609,7 @@
       <span class="school serif">Wuhan Huaxia Institute of Technology</span>
       <span class="major"> · B.Eng. in Automation · Rigorous foundation in control systems, embedded devices, and automation engineering.</span>
     </div>
-    <div class="date">2010 - 2014</div>
+    <div class="date">Sep 2010 - Jun 2014</div>
   </div>
 </section>
 

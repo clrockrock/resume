@@ -32,7 +32,7 @@
 ├── resume-zh.pdf     # 中文交付 PDF（严格 2 页）
 ├── content.json      # 英文结构化数据契约 IR
 ├── content-cn.json   # 中文结构化数据契约 IR
-└── fonts/            # 自包含字体资源（JetBrains Mono, 仓耳今楷02）
+└── fonts/            # 字体资源（Charter、JetBrains Mono、仓耳今楷02）
 ```
 
 ## 本地预览 / Preview Locally
