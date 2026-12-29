@@ -30,7 +30,7 @@
     "name": "Yan Zhong",
     "title": "Senior Full-Stack Architect · AI Agent & Web Platforms",
     "contact": "github.com/clrockrock · noclrock@gmail.com · +86 131 2999 0302 · Wuhan, China",
-    "summary": "Full-stack architect with 12 years in software development. At Hubei Kehuitong, built a grant application assistant (Electron, React, Node.js, MCP) for evidence checks and annex assembly. Internal Mac / Windows builds are available. Earlier work covers graphics, dashboards and medical IoT.",
+    "summary": "Full-stack architect with 12 years in software development. At Hubei Kehuitong, researched agent frameworks, policy evaluation and indicator computation, and built a desktop AI application for grant material processing. Earlier work spans online design, canvas engines, dashboards and medical IoT.",
     "metrics": [
       {
         "value": "12 Yrs",
@@ -60,31 +60,31 @@
       },
       {
         "period": "2026 - Present",
-        "milestone": "Kehuitong: Delivery & AI: One-week multi-app Kepaipai launch; management hub prototype; assisted grading of 370 answer sheets across five exams."
+        "milestone": "Kehuitong: AI & Delivery: Contract registration lead (probation): production Aug 24; mini-program Aug 29. Set up automated certificates, Codeup CI and Docker deployment."
       }
     ],
     "projects": [
       {
-        "name": "Technology Contract Registration",
-        "period": "2026 - Present",
-        "kind": "Hubei Kehuitong",
-        "badge": "Project lead",
-        "role": "Led contract registration in Jul–Aug during probation (requirements, task allocation, release); also owned science services portal orders and payments.",
+        "name": "AI Grant Application Assistant",
+        "period": "Dec 2026 - Present",
+        "kind": "Hubei Kehuitong · Desktop app",
+        "badge": "Full-stack engineer",
+        "role": "Turned repetitive material preparation and verification for patent cultivation applications into a desktop AI assistant.",
         "actions": [
-          "Built the core Spring Boot backend, most React admin features and later mini-program improvements. Introduced automated certificates, Codeup CI and Docker deployment. Built payment, receipt, notification and invoice interfaces."
+          "Built an Electron/React/Node.js workspace. The agent calls deterministic MCP tools for parsing, source-linked checks and directory/annex assembly, exporting Word drafts and annex PDFs."
         ],
-        "impact": "Released management software August 24 and mini-program August 29. Integrated live WeChat QR payments for the science services portal; formal business integration is pending."
+        "impact": "Built and internally tested Windows/macOS installers; not formally released. Also built an AI grading tool supporting 370 answer sheets across five exams."
       },
       {
         "name": "Nexus AI Agent Platform & Tiered Cultivation",
         "period": "2026",
-        "kind": "R&D prototype",
+        "kind": "Policy assessment R&D",
         "badge": "Agent framework R&D",
-        "role": "Developed the first agent framework and policy assessment demo for the technical director.",
+        "role": "Built the first agent framework demo for the technical director’s policy assessment and indicator computation research.",
         "actions": [
-          "Coordinated Nx/NestJS/MCP tools with LangGraph and session interrupts for human entity resolution; used Crawlee for evidence and Zen Engine/JDM decision tables for policy scoring."
+          "Orchestrated MCP tools and human entity resolution with Nx/NestJS and LangGraph. Collected records with Crawlee; encoded policy rules and indicator calculations in JDM decision tables executed by Zen Engine (WASM)."
         ],
-        "impact": "Research demo, not in production. Mapped 302 indicators (233 declared in the research version); verification list covered 739 companies."
+        "impact": "Delivered a research demo, not in production. Mapped 302 policy indicators (233 declared in the research version); verification list covered 739 companies."
       },
       {
         "name": "Aitubiao Studio & Canvas Engine",
