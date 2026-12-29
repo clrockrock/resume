@@ -3,9 +3,9 @@
 > Senior Full-Stack Architect · AI Agent & Web Platforms / 全栈工程师 / 架构师 · AI Agent底座 & Web图形平台
 
 - 🌐 **Online Web Resumes (双语在线简历)**:
-  - 🇺🇸 **English Version**: [https://clrockrock.github.io/resume/en/](https://clrockrock.github.io/resume/en/)
-  - 🇨🇳 **中文版**: [https://clrockrock.github.io/resume/zh/](https://clrockrock.github.io/resume/zh/)
-- 正式域名启用后： [English](https://resume.clrock.cn/en/) · [中文版](https://resume.clrock.cn/zh/)（GitHub Pages 原链接向下兼容）。
+  - 🇺🇸 **English Version**: [https://resume.clrock.cn/en/](https://resume.clrock.cn/en/)
+  - 🇨🇳 **中文版**: [https://resume.clrock.cn/zh/](https://resume.clrock.cn/zh/)
+- 默认入口：[https://resume.clrock.cn/](https://resume.clrock.cn/)（英文）。原 [GitHub Pages 入口](https://clrockrock.github.io/resume/) 由 GitHub 重定向到正式域名。
 - 📄 **Download PDFs (PDF 简历直链)**:
   - 🇺🇸 **English PDF (2-Page A4)**: [resume-en.pdf](resume-en.pdf)
   - 🇨🇳 **中文版 PDF (2页标准 A4)**: [resume-zh.pdf](resume-zh.pdf)
@@ -42,7 +42,7 @@
 
 ## 本地预览 / Preview Locally
 
-保留默认入口及原有 .html 链接；推荐使用对称的 `/en/` 与 `/zh/`。更新每种语言的源 HTML 和对应 JSON（简介由 JSON 同步），执行生成器后提交静态产物。`site-url.txt` 是当前可访问站点的唯一基址配置。正式域名完成 GitHub Pages 绑定、DNS 和 HTTPS 验证后，更新该文件并重新生成 canonical / hreflang。
+保留默认入口及原有 .html 链接；推荐使用对称的 `/en/` 与 `/zh/`。更新每种语言的源 HTML 和对应 JSON（简介由 JSON 同步），执行生成器后提交静态产物。`site-url.txt` 是当前可访问站点的唯一基址配置。正式域名已完成 GitHub Pages 绑定及 DNS / HTTPS 验证；如将来变更域名，更新该文件并重新生成 canonical / hreflang。
 
 Keep the original entry links; use the symmetric language URLs for new links. Edit the source HTML and its JSON, then regenerate the aliases.
 
