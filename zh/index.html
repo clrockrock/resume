@@ -152,7 +152,6 @@
       .header { flex-direction: column; align-items: flex-start; gap: 10px; }
       .contact { text-align: left; }
       .metrics { grid-template-columns: 1fr 1fr; gap: 14px 12px; }
-      .timeline { flex-direction: column; gap: 12px; }
       .convictions { grid-template-columns: 1fr; gap: 14px; }
       .proj-role { float: none; display: inline-block; margin-top: 6px; }
       .skill-row { flex-direction: column; gap: 4px; }
@@ -285,22 +284,23 @@
   .summary .hl { color: var(--brand); }
 
   /* TIMELINE */
-  .timeline { display: flex; gap: 6.5mm; margin-bottom: 4.5mm; }
-  .tl-step { flex: 1; padding: 0.8mm 0; break-inside: avoid; }
+  .timeline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6.5mm; margin-bottom: 4.5mm; }
+  .tl-step { min-width: 0; padding: 0.8mm 0; break-inside: avoid; }
   .tl-top {
-    display: flex; align-items: baseline; gap: 1.8mm;
-    margin-bottom: 0.6mm;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.7mm;
+    align-items: start; margin-bottom: 0.6mm;
   }
   .tl-year {
     font-family: var(--serif);
     font-size: 10.8pt; font-weight: 500;
-    color: var(--brand); line-height: 1;
+    color: var(--brand); line-height: 1; white-space: nowrap;
   }
   .tl-head {
     font-size: 10.4pt; font-weight: 500;
-    color: var(--near-black);
+    color: var(--near-black); text-wrap: balance;
   }
-  .tl-body { font-size: 8.8pt; color: var(--olive); line-height: 1.5; }
+  .tl-body { font-size: 8.8pt; color: var(--olive); line-height: 1.5; text-wrap: pretty; line-break: strict; }
+  .tl-keep { white-space: nowrap; }
 
   /* PROJECTS */
   .project {
@@ -403,10 +403,12 @@
     section:not(.page-break) > .project { padding: 2.0mm 0; }
     section:not(.page-break) > .project:first-of-type { padding-top: 1.8mm; }
   }
+  @media screen and (max-width: 720px) {
+    .timeline { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  }
   @media screen and (max-width: 640px) {
     .name { white-space: normal; }
     .contact { min-width: 0; }
-    .tl-top { flex-wrap: wrap; }
     .convictions { grid-template-columns: 1fr; }
     .conv-card, .tl-step { min-width: 0; }
     .skill-row > * { min-width: 0; }
@@ -458,15 +460,15 @@
   <div class="timeline">
     <div class="tl-step">
       <div class="tl-top"><div class="tl-year serif">2014 - 2021</div><div class="tl-head">企业底座与实时通信</div></div>
-      <div class="tl-body">企业底座与实时通信：主导RBAC鉴权体系与Netty IoT遥测管道。</div>
+      <div class="tl-body">企业底座与实时通信：主导<span class="tl-keep">RBAC鉴权体系</span>与Netty <span class="tl-keep">IoT遥测管道。</span></div>
     </div>
     <div class="tl-step">
       <div class="tl-top"><div class="tl-year serif">2021 - 2026</div><div class="tl-head">图形基座与数据计算</div></div>
-      <div class="tl-body">图形基座与数据计算：主导自由画布底层引擎与Univer大屏链路。</div>
+      <div class="tl-body">图形基座与数据计算：主导自由画布<span class="tl-keep">底层引擎</span>与<span class="tl-keep">Univer大屏链路。</span></div>
     </div>
     <div class="tl-step">
-      <div class="tl-top"><div class="tl-year serif">2026 - 至今</div><div class="tl-head">湖北科惠通 · 业务与 AI</div></div>
-      <div class="tl-body">科派派多端整合一周上线；经营中台完成首批演示；AI 阅卷辅助 5 场考试、370 份答卷。</div>
+      <div class="tl-top"><div class="tl-year serif">2026 - 至今</div><div class="tl-head">湖北科惠通 · <span class="tl-keep">业务与 AI</span></div></div>
+      <div class="tl-body">科派派多端整合一周上线；<span class="tl-keep">经营中台</span>完成首批演示；<span class="tl-keep">AI 阅卷辅助</span> <span class="tl-keep">5 场考试、370 份答卷。</span></div>
     </div>
   </div>
 
