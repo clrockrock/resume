@@ -30,7 +30,7 @@
     "name": "Yan Zhong",
     "title": "Senior Full-Stack Architect · AI Agent & Web Platforms",
     "contact": "github.com/clrockrock · noclrock@gmail.com · +86 131 2999 0302 · Wuhan, China",
-    "summary": "Senior Full-Stack Engineer & Architect with 12 years of experience, specializing in enterprise AI Agent architectures, policy rule engines, infinite canvas graphic systems, and complex data platforms. Proven track record architecting distributed microservices, LangGraph state machine workflows, MCP tool routing, and WASM decision models across TypeScript, Node.js, NestJS, React, Vue, and Angular.",
+    "summary": "Full-stack architect with 12 years in software development. At Hubei Kehuitong, built a grant application assistant (Electron, React, Node.js, MCP) for evidence checks and annex assembly. Internal Mac / Windows builds; cold-cache export of one synthetic 600-page annex fell from 9.74 to 6.15 seconds. Earlier work covers graphics, dashboards and medical IoT.",
     "metrics": [
       {
         "value": "12 Yrs",
@@ -60,21 +60,31 @@
       },
       {
         "period": "2026 - Present",
-        "milestone": "AI Agent Platforms: Architected Nexus microservices and LangGraph workflows."
+        "milestone": "Kehuitong: Delivery & AI: One-week multi-app Kepaipai launch; management hub prototype; assisted grading of 370 answer sheets across five exams."
       }
     ],
     "projects": [
       {
-        "name": "Nexus AI Agent Platform & Tiered Cultivation",
+        "name": "Technology Contract Registration",
         "period": "2026 - Present",
-        "role": "Lead Architect & Full-Stack Lead for enterprise AI Agent microservices platform and high-tech enterprise evaluation engine.",
+        "kind": "Hubei Kehuitong",
+        "badge": "Project lead",
+        "role": "Led contract registration in Jul–Aug during probation (requirements, task allocation, release); also owned science services portal orders and payments.",
         "actions": [
-          "Built distributed microservice cluster using Nx Monorepo and NestJS, integrating Model Context Protocol (MCP) standards for dynamic tool routing.",
-          "Engineered LangGraph state machines with Human-in-the-Loop (HITL) entity disambiguation to eliminate factual hallucinations.",
-          "Built Crawlee data pipelines with 30KB defensive tool quotas, injecting verified facts into blackboards.",
-          "Integrated Zen Engine WASM runtime for sub-second policy decision evaluation and immutable audit snapshots."
+          "Built the core Spring Boot backend, most React admin features and later mini-program improvements. Introduced automated certificates, Codeup CI and Docker deployment. Built payment, receipt, notification and invoice interfaces."
         ],
-        "impact": "Delivered deterministic AI state machines with sub-second streaming and seamless recovery, evaluating 300+ atomic indicators across policies."
+        "impact": "Released management software August 24 and mini-program August 29. Integrated live WeChat QR payments for the science services portal; formal business integration is pending."
+      },
+      {
+        "name": "Nexus AI Agent Platform & Tiered Cultivation",
+        "period": "2026",
+        "kind": "R&D prototype",
+        "badge": "Agent framework R&D",
+        "role": "Developed the first agent framework and policy assessment demo for the technical director.",
+        "actions": [
+          "Coordinated Nx/NestJS/MCP tools with LangGraph and session interrupts for human entity resolution; used Crawlee for evidence and Zen Engine/JDM decision tables for policy scoring."
+        ],
+        "impact": "Research demo, not in production. Mapped 302 indicators (233 declared in the research version); verification list covered 739 companies."
       },
       {
         "name": "Aitubiao Studio & Canvas Engine",
@@ -132,7 +142,7 @@
       {
         "school": "Wuhan Huaxia Institute of Technology",
         "degree": "B.Eng. in Automation",
-        "period": "2010 - 2014"
+        "period": "Sep 2010 - Jun 2014"
       }
     ]
   }
