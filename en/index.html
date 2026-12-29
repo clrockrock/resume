@@ -134,7 +134,6 @@
       .header { flex-direction: column; align-items: flex-start; gap: 10px; }
       .contact { text-align: left; }
       .metrics { grid-template-columns: 1fr 1fr; gap: 14px 12px; }
-      .timeline { flex-direction: column; gap: 12px; }
       .convictions { grid-template-columns: 1fr; gap: 14px; }
       .proj-role { float: none; display: inline-block; margin-top: 6px; }
       .skill-row { flex-direction: column; gap: 4px; }
@@ -261,22 +260,23 @@
   .summary .hl { color: var(--brand); }
 
   /* TIMELINE */
-  .timeline { display: flex; gap: 6.5mm; margin-bottom: 3.2mm; }
-  .tl-step { flex: 1; padding: 0.6mm 0; break-inside: avoid; }
+  .timeline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6.5mm; margin-bottom: 3.2mm; }
+  .tl-step { min-width: 0; padding: 0.6mm 0; break-inside: avoid; }
   .tl-top {
-    display: flex; align-items: baseline; gap: 1.8mm;
-    margin-bottom: 0.5mm;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.7mm;
+    align-items: start; margin-bottom: 0.5mm;
   }
   .tl-year {
     font-family: var(--serif);
     font-size: 10.6pt; font-weight: 500;
-    color: var(--brand); line-height: 1;
+    color: var(--brand); line-height: 1; white-space: nowrap;
   }
   .tl-head {
     font-size: 10.3pt; font-weight: 500;
-    color: var(--near-black);
+    color: var(--near-black); text-wrap: balance;
   }
-  .tl-body { font-size: 8.8pt; color: var(--olive); line-height: 1.44; }
+  .tl-body { font-size: 8.8pt; color: var(--olive); line-height: 1.44; text-wrap: pretty; line-break: strict; }
+  .tl-keep { white-space: nowrap; }
 
   /* PROJECTS */
   .project {
@@ -380,10 +380,12 @@
     section:not(.page-break) > .project { padding: 0.9mm 0; }
     section:not(.page-break) > .project:first-of-type { padding-top: 1.5mm; }
   }
+  @media screen and (max-width: 720px) {
+    .timeline { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  }
   @media screen and (max-width: 640px) {
     .name { white-space: normal; }
     .contact { min-width: 0; }
-    .tl-top { flex-wrap: wrap; }
     .convictions { grid-template-columns: 1fr; }
     .conv-card, .tl-step { min-width: 0; }
     .skill-row > * { min-width: 0; }
@@ -434,15 +436,15 @@
   <div class="timeline">
     <div class="tl-step">
       <div class="tl-top"><div class="tl-year serif">2014 - 2021</div><div class="tl-head">Enterprise Systems</div></div>
-      <div class="tl-body">Enterprise Systems: Architected RBAC layers, Spring AOP, and Netty IoT streams.</div>
+      <div class="tl-body">Enterprise Systems: Architected RBAC layers, Spring AOP, and Netty <span class="tl-keep">IoT streams.</span></div>
     </div>
     <div class="tl-step">
       <div class="tl-top"><div class="tl-year serif">2021 - 2026</div><div class="tl-head">Graphic &amp; AI Pipelines</div></div>
-      <div class="tl-body">Graphic &amp; AI Pipelines: Spearheaded canvas engine and Univer dashboard pipeline.</div>
+      <div class="tl-body">Graphic &amp; AI Pipelines: Spearheaded canvas engine and Univer <span class="tl-keep">dashboard pipeline.</span></div>
     </div>
     <div class="tl-step">
-      <div class="tl-top"><div class="tl-year serif">2026 - Present</div><div class="tl-head">Kehuitong: Delivery &amp; AI</div></div>
-      <div class="tl-body">One-week multi-app Kepaipai launch; management hub prototype; assisted grading of 370 answer sheets across five exams.</div>
+      <div class="tl-top"><div class="tl-year serif">2026 - Present</div><div class="tl-head">Kehuitong: <span class="tl-keep">Delivery &amp; AI</span></div></div>
+      <div class="tl-body">One-week multi-app Kepaipai launch; management hub prototype; assisted grading of <span class="tl-keep">370 answer sheets</span> across <span class="tl-keep">five exams.</span></div>
     </div>
   </div>
 
